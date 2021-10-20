@@ -83,8 +83,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 |           |    `OBTIME`     |
 | -------------  |-------------|
 | **Definition** | Time of observation of or start time of observation period |
-| **Comments**   | hh:mm or hh:mm:ss format. if time is a range of hours enter as:
-[OBTIME] = 19:00, [OBTIMEend] = 21:00. It time is in a UTC format, convert based on timezone in which the data were collected. |
+| **Comments**   | hh:mm or hh:mm:ss format. if time is a range of hours enter as: [OBTIME] = 19:00, [OBTIMEend] = 21:00. It time is in a UTC format, convert based on timezone in which the data were collected. |
 | **Example|
 | **Data type**   | hh:mm or hh:mm:ss |
 | **Data validation restrictions**   |  |
@@ -93,8 +92,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 |           |    `OBTIME`     |
 | -------------  |-------------|
 | **Definition** | End of observation period |
-| **Comments**   | hh:mm or hh:mm:ss format. if time is a range of hours enter as:
-[OBTIME] = 19:00, [OBTIMEend] = 21:00. It time is in a UTC format, convert based on timezone in which the data were collected. |
+| **Comments**   | hh:mm or hh:mm:ss format. if time is a range of hours enter as: [OBTIME] = 19:00, [OBTIMEend] = 21:00. It time is in a UTC format, convert based on timezone in which the data were collected. |
 | **Examples**   | |
 | **Data type**   | hh:mm or hh:mm:ss |
 | **Data validation restrictions**   |  |
@@ -125,10 +123,12 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | -------------  |-------------|
 | **Definition** | Unique Element identification code |
 | **Comments**   | also used for indirect types of evidence including tracks, scat, browse, perennial nests – if the identification is certain|
-| **Examples**   |`Wood Turtle` |
+| **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   | 10-12 |
 | **Data validation restrictions**   | |
 | **Internal or external use**   | Internal use |
+| **Internal use required**   | Yes otherwise, record will not be exported from FileMaker |
 
 
 #### `NAMETEMP`
