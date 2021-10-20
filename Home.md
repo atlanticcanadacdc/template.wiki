@@ -3,4 +3,4 @@
 * [[Field metadata]]
 * [[Field controlled vocabularies]]
 * [[Standards for complex observation types]]
-* [[Database generated fields: internal use only]]
+* [[Database-generated field metadata: internal use only|Database generated fields]]
