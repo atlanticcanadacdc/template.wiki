@@ -70,7 +70,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Internal use required**   |No. This gets added to record by data manager with script (based on coordinates)…but required if checking whether ELCODE-PR exists in EST|
 
 ## Observation details
-### ACCURACY/QUALITY Attributes
+### Accuracy/Quality Attributes
 #### `CONFEATYPE`
 |           |     `CONFEATYPE`     |
 | -------------  |-------------|
@@ -121,7 +121,7 @@ Under 15 m = very high
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. Added by Data Manager|
 
-### ENVIRONMENTAL Attributes
+### Environmental Attributes
 #### `GENDESC`
 |           |     `GENDESC`     |
 | -------------  |-------------|
@@ -132,3 +132,21 @@ Under 15 m = very high
 | **Length limit**   | 255 |
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. |
+
+### Reference Attributes
+#### `RUID`
+|           |     `RUID`     |
+| -------------  |-------------|
+| **Definition** | |
+| **Comments**   | a unique ID to help trace back to the source record as follows:
+ID_BESTSOURCE_LOAD DATE, using the formula:
+=B2&"_"&AI2&"_LOADDATE"
+ where:
+- ID is any ID the record originally came with. If the provided IDs are not unique or the data didn't come with any identifier I add another column called [line], then just give each record a sequential identifier then use that in the formula above. Concatenating this info makes the RUID unique across all datasets in the database (mostly) which helps when needing to check records
+- LOADDATE is the day it gets loaded (yymmdd)
+ |
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | 255 |
+| **Internal or external use**   | Internal use |
+| **Internal use required**   |Yes. Added by Data Manager |
