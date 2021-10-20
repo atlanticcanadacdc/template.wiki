@@ -70,7 +70,8 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Internal use required**   |No. This gets added to record by data manager with script (based on coordinates)…but required if checking whether ELCODE-PR exists in EST|
 
 ## Observation details
-### `CONFEATYPE`
+### ACCURACY/QUALITY Attributes
+#### `CONFEATYPE`
 |           |     `CONFEATYPE`     |
 | -------------  |-------------|
 | **Definition** | Conceptual Feature Type. Geometry representing the observation|
@@ -80,7 +81,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. Added by Data Manager|
 
-### `LOCUNCTYPE`
+#### `LOCUNCTYPE`
 |           |     `LOCUNCTYPE`     |
 | -------------  |-------------|
 | **Definition** | Location Uncertainty Type. "Areal - Delimited" = contained within a specified landscape feature.|
@@ -93,22 +94,41 @@ When LOCUNCM >15 = Areal – Estimated |
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. Added by Data Manager|
 
-### `CCU
-|           |     `CONFEATYPE`     |
+#### `REPRACCU`
+|           |     `REPRACCU`     |
 | -------------  |-------------|
-| **Definition** | Conceptual Feature Type. Geometry representing the observation|
-| **Comments**   | |
+| **Definition** | |
+| **Comments**   |{very high, high, medium, low, very low}
+ 
+Under 15 m = very high
+16-56 m = high
+57-399 m = medium
+400-2800 m = low
+2800+ m = very low
+ |
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. Added by Data Manager|
 
-### `CONFEATYPE`
-|           |     `CONFEATYPE`     |
+#### `CONFCOMP`
+|           |     `CONFCOMP`     |
 | -------------  |-------------|
-| **Definition** | Conceptual Feature Type. Geometry representing the observation|
-| **Comments**   | |
+| **Definition** | |
+| **Comments**   | {unknown} is the only value we use.|
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. Added by Data Manager|
+
+### ENVIRONMENTAL Attributes
+#### `GENDESC`
+|           |     `GENDESC`     |
+| -------------  |-------------|
+| **Definition** | Compiled General Description data|
+| **Comments**   | compiled from Habitat, ecology (3 entries), LocUseCls (2011), SOILcode (added to all recs) |
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | 255 |
+| **Internal or external use**   | Internal use |
+| **Internal use required**   |No. |
