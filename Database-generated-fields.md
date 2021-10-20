@@ -1,12 +1,10 @@
-## Field Metadata
-
 Jump to sections:
 [Identifier](#identifier), [When](#when), [What](#what), [Who](#who), [Where](#where), [Observation details](#observation-details), [Collection data](#collection-data), [Notes](#notes)
 
 Jump to fields: 
 
-### Identifier
-#### `IDNUM`
+## Identifier
+### `IDNUM`
 | |`IDNUM`|
 | -------------  |-------------|
 | **Definition** ||
@@ -15,8 +13,8 @@ Jump to fields:
 | **Data type**   | |
 
 
-### What
-#### `MCODE`
+## What
+### `MCODE`
 |           |    `MCODE`      |
 | -------------  |-------------|
 | **Definition** | 8 character ‘Museum Code’ (1 to 4 = genus, 5 to 8 = sp+ssp) |
@@ -28,8 +26,8 @@ Jump to fields:
 | **Internal use required**   | No. automatically generated in FM |
 
 
-#### `NNAME`
-|           |     `NNAME`     |
+### `NNAME {SCNAME}`
+|           |     `NNAME {SCNAME}`     |
 | -------------  |-------------|
 | **Definition** | ACCDC use. scientific name of taxon given by reference |
 | **Comments**   | Nature Serve Specifications:
@@ -39,3 +37,78 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Internal or external use**   | Internal use |
 | **Internal use required**   | No. This gets Inherited in FM from the observation’s ELCODE|
 
+### `COMNAME`
+|           |     `COMNAME`     |
+| -------------  |-------------|
+| **Definition** | English common name |
+| **Comments**   | Nature Serve Specifications|
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Internal or external use**   | Internal use |
+| **Internal use required**   | No. This gets Inherited in FM from the observation’s ELCODE|
+
+### `NOMCOMMUN`
+|           |     `NOMCOMMUN`     |
+| -------------  |-------------|
+| **Definition** | French common name |
+| **Comments**   | Nature Serve Specifications. Accents...|
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Internal or external use**   | Internal use |
+| **Internal use required**   |No. This gets Inherited in FM from the observation’s ELCODE|
+
+## Where
+### `SUBNAT`
+|           |     `SUBNAT`     |
+| -------------  |-------------|
+| **Definition** | Province|
+| **Comments**   | Nature Serve Specifications. Accents...|
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | 2 |
+| **Internal or external use**   | Internal use |
+| **Internal use required**   |No. This gets added to record by data manager with script (based on coordinates)…but required if checking whether ELCODE-PR exists in EST|
+
+## Observation details
+### `CONFEATYPE`
+|           |     `CONFEATYPE`     |
+| -------------  |-------------|
+| **Definition** | Conceptual Feature Type. Geometry representing the observation|
+| **Comments**   | |
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Internal or external use**   | Internal use |
+| **Internal use required**   |No. Added by Data Manager|
+
+### `LOCUNCTYPE`
+|           |     `LOCUNCTYPE`     |
+| -------------  |-------------|
+| **Definition** | Location Uncertainty Type. "Areal - Delimited" = contained within a specified landscape feature.|
+| **Comments**   |{Negligible, Areal - Estimated, Areal – Delimited, Linear}
+ 
+When LOCUNCM <=15 = Negligible
+When LOCUNCM >15 = Areal – Estimated |
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Internal or external use**   | Internal use |
+| **Internal use required**   |No. Added by Data Manager|
+
+### `CCU
+|           |     `CONFEATYPE`     |
+| -------------  |-------------|
+| **Definition** | Conceptual Feature Type. Geometry representing the observation|
+| **Comments**   | |
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Internal or external use**   | Internal use |
+| **Internal use required**   |No. Added by Data Manager|
+
+### `CONFEATYPE`
+|           |     `CONFEATYPE`     |
+| -------------  |-------------|
+| **Definition** | Conceptual Feature Type. Geometry representing the observation|
+| **Comments**   | |
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Internal or external use**   | Internal use |
+| **Internal use required**   |No. Added by Data Manager|
