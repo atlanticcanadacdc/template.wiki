@@ -12,6 +12,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Examples**   | `TP1234`, `NS-RP025-2_617`, `Tupper-Barrens_525`|
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | Each `REFNUM` value must be unique. |
+| **Internal use required**   | Yes. Data Manager can add if not present |
 
 # When
 ## `YYYY`
@@ -125,7 +126,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Length limit**   | 10-12 |
 | **Data validation restrictions**   | |
-| **Internal or external use**   | Internal use |
+| **Internal or external use**   | Internal use only |
 | **Internal use required**   | Yes otherwise, record will not be exported from FileMaker |
 
 
@@ -476,3 +477,69 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
+
+## `NOTE3`
+|           |    `NOTE3`      |
+| -------------  |-------------|
+| **Definition** | Miscellaneous information of value that cannot be entered in other fields |
+| **Comments**   |   Ensure these do not contain values that fit in other standard fields      |
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Data validation restrictions**   | |
+
+# Reference Attributes
+## `RUID`
+|           |     `RUID`     |
+| -------------  |-------------|
+| **Definition** |a unique ID to help trace back to the source record as follows: `ID_BESTSOURCE_LOAD DATE`|
+| **Comments**   | using the formula: `=B2&"_"&AI2&"_LOADDATE"` where:<ul><li>`ID `is any ID the record originally came with. If the provided IDs are not unique or the data didn't come with any identifier I add another column called [line], then just give each record a sequential identifier then use that in the formula above. Concatenating this info makes the RUID unique across all datasets in the database (mostly) which helps when needing to check records </li><li>`LOADDATE` is the day it gets loaded (yymmdd)</li></ul>|
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | |
+| **Internal or external use**   | Internal use only |
+| **Internal use required**   | Yes. Added by Data Manager |
+
+## `BESTSOURCE`
+|           |     `BESTSOURCE`     |
+| -------------  |-------------|
+| **Definition** |Unique ID identifying the dataset|
+| **Comments**   | This is assigned in the SOURCES database when a new citation is created<br />When creating a SOURCE in the SOURCES database, be as concise as possible. The fine details are captured in the record itself.<br />E.g., TITLE:  "Email to Sean Blaney re: nesting Snapping Turtle, NB"<br />ABSTRACT: "Email to Sean Blaney re nesting Snapping Turtle in Lower Burton/Upper Swan Creek area, NB."|
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | 12|
+| **Internal or external use**   | Internal use only |
+| **Internal use required**   | Yes. Added by Data Manager |
+
+## `importFile`
+|           |     `importFile`     |
+| -------------  |-------------|
+| **Definition** |name of the spreadsheet file used to load the records|
+| **Comments**   |an excel spreadsheet name. append ‘!’ and worksheet name if relevant|
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | 255 |
+| **Internal or external use**   | Internal use only |
+| **Internal use required**   | Yes. Added by Data Manager |
+
+## `EDITION`
+|           |     `EDITION`     |
+| -------------  |-------------|
+| **Definition** |edition of the dataset|
+| **Comments**   |This now gets loaded to offload some work previously performed by FileMaker|
+| **Examples**   |`JLC 2017 04 13` |
+| **Data type**   | TEXT |
+| **Length limit**   | 14|
+| **Internal or external use**   | Internal use only |
+| **Internal use required**   | Yes. Added by Data Manager |
+
+## `MAINHIST`
+|           |     `MAINHIST`     |
+| -------------  |-------------|
+| **Definition** |standard maintenance history string added to new records|
+| **Comments**   |`="ACCDC	"&AJ2&"	QC,GIS"` (note that 4 spaces used to separate items here)
+where AJ is EDITION|
+| **Examples**   ||
+| **Data type**   | TEXT |
+| **Length limit**   | |
+| **Internal or external use**   | Internal use only |
+| **Internal use required**   | Yes. Added by Data Manager |
