@@ -108,6 +108,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Examples**   | `Clemmys insculpta` |
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | External use |
 
 #### `COMMON NAME`
 |           |     `COMMON NAME`     |
@@ -117,6 +118,18 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Examples**   |`Wood Turtle` |
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | External use |
+
+#### `ELCODE`
+|           |     `ELCODE`     |
+| -------------  |-------------|
+| **Definition** | Unique Element identification code |
+| **Comments**   | also used for indirect types of evidence including tracks, scat, browse, perennial nests – if the identification is certain|
+| **Examples**   |`Wood Turtle` |
+| **Data type**   | TEXT |
+| **Data validation restrictions**   | |
+| **Internal or external use**   | Internal use |
+
 
 #### `NAMETEMP`
 |           |   `NAMETEMP`       |
