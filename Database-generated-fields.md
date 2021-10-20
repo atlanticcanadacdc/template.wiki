@@ -3,8 +3,8 @@ Jump to sections:
 
 Jump to fields: 
 
-## Identifier
-### `IDNUM`
+# Identifier
+## `IDNUM`
 | |`IDNUM`|
 | -------------  |-------------|
 | **Definition** ||
@@ -13,8 +13,8 @@ Jump to fields:
 | **Data type**   | |
 
 
-## What
-### `MCODE`
+# What
+## `MCODE`
 |           |    `MCODE`      |
 | -------------  |-------------|
 | **Definition** | 8 character ‘Museum Code’ (1 to 4 = genus, 5 to 8 = sp+ssp) |
@@ -26,7 +26,7 @@ Jump to fields:
 | **Internal use required**   | No. automatically generated in FM |
 
 
-### `NNAME {SCNAME}`
+## `NNAME {SCNAME}`
 |           |     `NNAME {SCNAME}`     |
 | -------------  |-------------|
 | **Definition** | ACCDC use. scientific name of taxon given by reference |
@@ -37,7 +37,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Internal or external use**   | Internal use |
 | **Internal use required**   | No. This gets Inherited in FM from the observation’s ELCODE|
 
-### `COMNAME`
+## `COMNAME`
 |           |     `COMNAME`     |
 | -------------  |-------------|
 | **Definition** | English common name |
@@ -47,7 +47,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Internal or external use**   | Internal use |
 | **Internal use required**   | No. This gets Inherited in FM from the observation’s ELCODE|
 
-### `NOMCOMMUN`
+## `NOMCOMMUN`
 |           |     `NOMCOMMUN`     |
 | -------------  |-------------|
 | **Definition** | French common name |
@@ -57,8 +57,8 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. This gets Inherited in FM from the observation’s ELCODE|
 
-## Where
-### `SUBNAT`
+# Where
+## `SUBNAT`
 |           |     `SUBNAT`     |
 | -------------  |-------------|
 | **Definition** | Province|
@@ -69,9 +69,9 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. This gets added to record by data manager with script (based on coordinates)…but required if checking whether ELCODE-PR exists in EST|
 
-## Observation details
-### Accuracy/Quality Attributes
-#### `CONFEATYPE`
+# Observation details
+## Accuracy/Quality Attributes
+### `CONFEATYPE`
 |           |     `CONFEATYPE`     |
 | -------------  |-------------|
 | **Definition** | Conceptual Feature Type. Geometry representing the observation|
@@ -81,7 +81,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. Added by Data Manager|
 
-#### `LOCUNCTYPE`
+### `LOCUNCTYPE`
 |           |     `LOCUNCTYPE`     |
 | -------------  |-------------|
 | **Definition** | Location Uncertainty Type. "Areal - Delimited" = contained within a specified landscape feature.|
@@ -94,7 +94,7 @@ When LOCUNCM >15 = Areal – Estimated |
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. Added by Data Manager|
 
-#### `REPRACCU`
+### `REPRACCU`
 |           |     `REPRACCU`     |
 | -------------  |-------------|
 | **Definition** | |
@@ -111,7 +111,7 @@ Under 15 m = very high
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. Added by Data Manager|
 
-#### `CONFCOMP`
+### `CONFCOMP`
 |           |     `CONFCOMP`     |
 | -------------  |-------------|
 | **Definition** | |
@@ -121,8 +121,8 @@ Under 15 m = very high
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. Added by Data Manager|
 
-### Environmental Attributes
-#### `GENDESC`
+## Environmental Attributes
+### `GENDESC`
 |           |     `GENDESC`     |
 | -------------  |-------------|
 | **Definition** | Compiled General Description data|
@@ -133,8 +133,8 @@ Under 15 m = very high
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. |
 
-### Reference Attributes
-#### `RUID`
+## Reference Attributes
+### `RUID`
 |           |     `RUID`     |
 | -------------  |-------------|
 | **Definition** | |
