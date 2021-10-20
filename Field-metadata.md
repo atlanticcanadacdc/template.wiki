@@ -1,12 +1,10 @@
-## Field Metadata
-
 Jump to sections:
 [Identifier](#identifier), [When](#when), [What](#what), [Who](#who), [Where](#where), [Observation details](#observation-details), [Collection data](#collection-data), [Notes](#notes)
 
 Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), [`yyyy2`](#yyyy2), [`mm2`](#mm2), [`dd2`](#dd2), [`obDATEverbatim`](#obdateverbatim), [`SCNAME`](#scname), [`COMMON NAME`](#common-name), [`ELCODE`](#elcode), [`NAMETEMP`](#nametemp), [`NOTETAX`](#notetax), [`OBSERVER`](#observer), [`IDENTBY`](#identby), [`LATDEC`](#latdec), [`LONDEC`](#londec), [`LATDEC2`](#latdec2), [`LONDEC2`](#londec2),[`_NOTELOCcoordinates`](#_noteloccoordinates),[`LOCUNCM`](#locuncm),[`_NOTELOClocuncm`](#_noteloclocuncm) ,[`SURVEYSITE`](#surveysite) ,[`_NOTELOCsurveysite`](#_notelocsurveysite) ,[`DIRECTIONS`](#directions) ,[`_NOTELOCdirections`](#_notelocdirections) ,[`SITECODE`](#sitecode) ,[`ELEVmin`](#elevmin),[`OBEVID`](#obevid) ,[`OBABUN`](#obabun) ,[`OBABUNSITE`](#obabunsite) ,[`OBCOUNT`](#obcount) ,[`OBASSP`](#obassp) ,[`OBDESC`](#obdesc) ,[`OBACTIV`](#obactiv) ,[`OBPHEN`](#obphen) ,[`OBSEX`](#obsex) ,[`HABITAT`](#habitat) ,[`OBTHREAT`](#obthreat) ,[`ENVIRONMENTAL`](#environmental) ,[`URL`](#url) ,[`PROJECT`](#project) ,[`PROTOCOL`](#protocol),[`COLLECTION`](#collection) ,[`COLLNUM`](#collnum) ,[`COLLDUP`](#colldup) ,[`ACCNUM`](#accnum),[`NOTE1`](#note1) ,[`NOTE2`](#note2)
 
-### Identifier
-#### `REFNUM`
+# Identifier
+## `REFNUM`
 | |`REFNUM`|
 | -------------  |-------------|
 | **Definition** | Record ID (e.g., field or collection number) assigned by observer.|
@@ -15,8 +13,8 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | Each `REFNUM` value must be unique. |
 
-### When
-#### `YYYY`
+# When
+## `YYYY`
 | |    `YYYY`      |
 | -------------  |-------------|
 | **Definition** |Year of observation  |
@@ -25,7 +23,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | **Allow:** Text length **Data:** equal to **Length:** 4 |
 
-#### `MM`
+## `MM`
 | |     `MM`    |
 | -------------  |-------------|
 | **Definition** | Month of observation |
@@ -34,7 +32,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | **Allow:** Text length **Data:** between **Minimum:** 1 **Maximum:** 2 |
 
-#### `DD`
+## `DD`
 |           |     `DD`     |
 | -------------  |-------------|
 | **Definition** | Day of observation |
@@ -43,7 +41,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | **Allow:** Text length **Data:** between **Minimum:** 1 **Maximum:** 2 |
 
-#### `yyyy2`
+## `yyyy2`
 |           |   `yyyy2`      |
 | -------------  |-------------|
 | **Definition** | End year of a date range for observation |
@@ -52,7 +50,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | **Allow:** Text length **Data:** equal to **Length:** 4 |
 
-#### `mm2`
+## `mm2`
 |           |    `mm2`     |
 | -------------  |-------------|
 | **Definition** | End month of a date range for observation |
@@ -61,7 +59,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | **Allow:** Text length **Data:** between **Minimum:** 1 **Maximum:** 2 |
 
-#### `dd2`
+## `dd2`
 |           |    `dd2`     |
 | -------------  |-------------|
 | **Definition** | End day of a date range for observation |
@@ -70,7 +68,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | **Allow:** Text length **Data:** between **Minimum:** 1 **Maximum:** 2 |
 
-#### `obDATEverbatim`
+## `obDATEverbatim`
 |           |    `obDATEverbatim`     |
 | -------------  |-------------|
 | **Definition** | This field can hold any text description of the date or details about uncertainty |
@@ -79,7 +77,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   |  |
 
-#### `OBTIME`
+## `OBTIME`
 |           |    `OBTIME`     |
 | -------------  |-------------|
 | **Definition** | Time of observation of or start time of observation period |
@@ -88,7 +86,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | hh:mm or hh:mm:ss |
 | **Data validation restrictions**   |  |
 
-#### `OBTIMEend`
+## `OBTIMEend`
 |           |    `OBTIME`     |
 | -------------  |-------------|
 | **Definition** | End of observation period |
@@ -97,8 +95,8 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | hh:mm or hh:mm:ss |
 | **Data validation restrictions**   |  |
 
-### What
-#### `SCNAME`
+# What
+## `SCNAME`
 |           |    `SCNAME`      |
 | -------------  |-------------|
 | **Definition** | Scientific name as given by reference |
@@ -108,7 +106,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data validation restrictions**   | |
 | **Internal or external use**   | External use |
 
-#### `COMMON NAME`
+## `COMMON NAME`
 |           |     `COMMON NAME`     |
 | -------------  |-------------|
 | **Definition** | English name |
@@ -118,7 +116,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data validation restrictions**   | |
 | **Internal or external use**   | External use |
 
-#### `ELCODE`
+## `ELCODE`
 |           |     `ELCODE`     |
 | -------------  |-------------|
 | **Definition** | Unique Element identification code |
@@ -131,7 +129,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Internal use required**   | Yes otherwise, record will not be exported from FileMaker |
 
 
-#### `NAMETEMP`
+## `NAMETEMP`
 |           |   `NAMETEMP`       |
 | -------------  |-------------|
 | **Definition** | Temporary name. Use this field to store names you are uncertain about and names not yet identified to the species level.  |
@@ -140,7 +138,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**    | |
 
-#### `NOTETAX`
+## `NOTETAX`
 |           |    `NOTETAX`      |
 | -------------  |-------------|
 | **Definition** | Relevant information on identification |
@@ -149,8 +147,8 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-### Who
-#### `OBSERVER`
+# Who
+## `OBSERVER`
 |           | `OBSERVER`       |
 | -------------  |-------------|
 | **Definition** | Person who collected datum in field |
@@ -159,7 +157,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `IDENTBY`
+## `IDENTBY`
 |           |    `IDENTBY`     |
 | -------------  |-------------|
 | **Definition** | Person identifying record (esp. where diff. from observer) |
@@ -168,8 +166,8 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-### Where
-#### `LATDEC`
+# Where
+## `LATDEC`
 |           |    `LATDEC`      |
 | -------------  |-------------|
 | **Definition** | Latitude of observation in Decimal Degrees |
@@ -178,7 +176,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | DECIMAL NUMBER |
 | **Data validation restrictions**   | **Allow:** Decimal **Data:** between **Minimum:** -90 **Maximum:** 90 |
 
-#### `LONDEC`
+## `LONDEC`
 |           |     LONDEC     |
 | -------------  |-------------|
 | **Definition** | Longitude of observation in Decimal Degrees |
@@ -187,7 +185,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | DECIMAL NUMBER |
 | **Data validation restrictions**   | **Allow:** Decimal **Data:** between **Minimum:** -180 **Maximum:** 180 |
 
-#### `LATDEC2`
+## `LATDEC2`
 |           |     `LATDEC2`     |
 | -------------  |-------------|
 | **Definition** | If observation is a linear transect, add end point here |
@@ -196,7 +194,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | DECIMAL NUMBER |
 | **Data validation restrictions**   | **Allow:** Decimal **Data:** between **Minimum:** -90 **Maximum:** 90 |
 
-#### `LONDEC2`
+## `LONDEC2`
 |           |     `LONDEC2`   |
 | -------------  |-------------|
 | **Definition** | If observation is a linear transect, add end point here |
@@ -205,7 +203,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | DECIMAL NUMBER |
 | **Data validation restrictions**   | **Allow:** Decimal **Data:** between **Minimum:** -180 **Maximum:** 180 |
 
-#### `_NOTELOCcoordinates`
+## `_NOTELOCcoordinates`
 |           |   `_NOTELOCcoordinates`       |
 | -------------  |-------------|
 | **Definition** | Basis of coordinates and/or remark upon extent |
@@ -214,7 +212,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `LOCUNCM`
+## `LOCUNCM`
 |           |     `LOCUNCM`     |
 | -------------  |-------------|
 | **Definition** |Estimated horizontal uncertainty distance of location (metres)  |
@@ -223,7 +221,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | POSITIVE INTEGER |
 | **Data validation restrictions**   | **Allow:** Whole number **Data:** greater than or equal to **Minimum:** 10 |
 
-#### `_NOTELOClocuncm`
+## `_NOTELOClocuncm`
 |           |     `_NOTELOClocuncm`     |
 | -------------  |-------------|
 | **Definition** | Further information on location uncertainty  |
@@ -232,7 +230,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `SURVEYSITE`
+## `SURVEYSITE`
 |           |     `SURVEYSITE`     |
 | -------------  |-------------|
 | **Definition** | Major landmark: permanent town or land feature nearby. Single placename of general locality, especially designated or proposed Protected Area. |
@@ -241,7 +239,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `_NOTELOCsurveysite`
+## `_NOTELOCsurveysite`
 |           |    `_NOTELOCsurveysite`      |
 | -------------  |-------------|
 | **Definition** | Further information about survey site.  |
@@ -250,7 +248,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `DIRECTIONS`
+## `DIRECTIONS`
 |           |     `DIRECTIONS`     |
 | -------------  |-------------|
 | **Definition** | Detailed instructions for re-finding observation. Distance and direction from a landmark |
@@ -259,7 +257,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `_NOTELOCdirections`
+## `_NOTELOCdirections`
 |           |   `_NOTELOCdirections`       |
 | -------------  |-------------|
 | **Definition** | Further information about directions  |
@@ -268,7 +266,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `SITECODE`
+## `SITECODE`
 |           |    `SITECODE`      |
 | -------------  |-------------|
 | **Definition** | Site reference code specific to the project or data collection event |
@@ -277,7 +275,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `ELEVmin`
+## `ELEVmin`
 |           |    `ELEVmin`      |
 | -------------  |-------------|
 | **Definition** |Elevation in metres  |
@@ -286,8 +284,8 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | POSITIVE INTEGER |
 | **Data validation restrictions**   | **Allow:** Whole number **Data:** greater than or equal to **Minimum:** 0 |
 
-### Observation details
-#### `OBEVID`
+# Observation details
+## `OBEVID`
 |           |    `OBEVID`      |
 | -------------  |-------------|
 | **Definition** | Nature of the evidence associated with the observation  |
@@ -296,7 +294,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | LOWERCASE TEXT |
 | **Data validation restrictions**   | Allowable values are: `sight record`, `specimen`,`photo`,`specimen;photo`,`aural detection`,`sound recording`,`video recording`,`indirect (e.g., scat, pellets, tracks, browse)`,`perennial nest site`,`iNaturalist`|
 
-#### `OBABUN`
+## `OBABUN`
 |           |    `OBABUN `   |
 | -------------  |-------------|
 | **Definition** | Verbal description of frequency with reference to the abundance at a specific point location |
@@ -305,7 +303,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | LOWERCASE TEXT |
 | **Data validation restrictions**   | Allowable values are: `abundant`,`locally common`,`scattered`,`rare`|
 
-#### `OBABUNSITE`
+## `OBABUNSITE`
 |           |    `OBABUNSITE`      |
 | -------------  |-------------|
 | **Definition** | Verbal description of frequency with reference to the larger survey area |
@@ -314,7 +312,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | LOWERCASE TEXT |
 | **Data validation restrictions**   | Allowable values are: `common within survey site`,`rare within survey site`,`uncommon within survey site`|
 
-#### `OBCOUNT`
+## `OBCOUNT`
 |           |   `OBCOUNT`      |
 | -------------  |-------------|
 | **Definition** | The number of individuals/units (e.g,. The number of adults, young, eggs) |
@@ -323,7 +321,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | POSITIVE INTEGER, sometimes TEXT |
 | **Data validation restrictions**   ||
 
-#### `OBASSP`
+## `OBASSP`
 |           |   `OBASSP`       |
 | -------------  |-------------|
 | **Definition** | Associated Species; species observed with taxon recorded |
@@ -332,7 +330,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   ||
 
-#### `OBDESC`
+## `OBDESC`
 |           |     `OBDESC`     |
 | -------------  |-------------|
 | **Definition** | Description of state, condition or appearance of individual/group |
@@ -341,7 +339,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   ||
 
-#### `OBACTIV`
+## `OBACTIV`
 |           |  `OBACTIV`        |
 | -------------  |-------------|
 | **Definition** | Activity or behavior observed |
@@ -350,7 +348,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   ||
 
-#### `OBPHEN`
+## `OBPHEN`
 |           |   `OBPHEN`       |
 | -------------  |-------------|
 | **Definition** | Phenology (bud, flower, seed; age or life stage) |
@@ -359,7 +357,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | LOWERCASE TEXT |
 | **Data validation restrictions**   | Lowercase text only |
 
-#### `OBSEX`
+## `OBSEX`
 |           |    `OBSEX`      |
 | -------------  |-------------|
 | **Definition** | Gender of taxon |
@@ -368,7 +366,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | LOWERCASE TEXT |
 | **Data validation restrictions**   | Lowercase text only |
 
-#### `HABITAT`
+## `HABITAT`
 |           |    `HABITAT`     |
 | -------------  |-------------|
 | **Definition** | Habitat in which the taxon was found |
@@ -377,7 +375,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `OBTHREAT`
+## `OBTHREAT`
 |           |    `OBTHREAT`     |
 | -------------  |-------------|
 | **Definition** | Information about natural or anthropogenic threats to the identified taxon at the place it was observed |
@@ -386,7 +384,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `ENVIRONMENTAL`
+## `ENVIRONMENTAL`
 |           |   `ENVIRONMENTAL`      |
 | -------------  |-------------|
 | **Definition** | A general field for any environmental conditions it is deemed valuable to retain |
@@ -395,7 +393,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `URL`
+## `URL`
 |           |    `URL`      |
 | -------------  |-------------|
 | **Definition** | URL of associated record for iNat, eBird checklist if applicable.  |
@@ -404,7 +402,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `PROJECT`
+## `PROJECT`
 |           |    `PROJECT`      |
 | -------------  |-------------|
 | **Definition** | Name for project for which the data were collected.  |
@@ -413,7 +411,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `PROTOCOL`
+## `PROTOCOL`
 |           |    `PROTOCOL`      |
 | -------------  |-------------|
 | **Definition** | Type of survey used for data collection |
@@ -422,8 +420,8 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | LOWERCASE TEXT |
 | **Data validation restrictions**   | Allowable values are: `incidental`,`point count`,`area search`,`trapping`,`songmeter`,`eBird - Incidental`,`eBird - Travelling`|
 
-### Collection data
-#### `COLLECTION`
+# Collection data
+## `COLLECTION`
 |           |   `COLLECTION`       |
 | -------------  |-------------|
 | **Definition** |Museum or institution holding specimen  |
@@ -432,7 +430,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `COLLNUM`
+## `COLLNUM`
 |           |   `COLLNUM`       |
 | -------------  |-------------|
 | **Definition** | Field or collection number assigned by the observer |
@@ -441,7 +439,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `COLLDUP`
+## `COLLDUP`
 |           |     `COLLDUP`     |
 | -------------  |-------------|
 | **Definition** | Number of duplicates of the specimen |
@@ -450,7 +448,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | POSITIVE INTEGER |
 | **Data validation restrictions**   |  **Allow:** Whole number **Data:** greater than **Minimum:** 0|
 
-#### `ACCNUM`
+## `ACCNUM`
 |           |   `ACCNUM`       |
 | -------------  |-------------|
 | **Definition** | Museum Accession number (assigned by museum/institution) |
@@ -460,8 +458,8 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data validation restrictions**   | |
 
 
-### Notes
-#### `NOTE1`
+# Notes
+## `NOTE1`
 |           |    `NOTE1`      |
 | -------------  |-------------|
 | **Definition** | Miscellaneous information of value that cannot be entered in other fields |
@@ -470,7 +468,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 
-#### `NOTE2`
+## `NOTE2`
 |           |    `NOTE2`      |
 | -------------  |-------------|
 | **Definition** | Miscellaneous information of value that cannot be entered in other fields |
