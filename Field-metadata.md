@@ -177,7 +177,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 |           |   `NAMETEMP`       |
 | -------------  |-------------|
 | **Definition** | Temporary name. Use this field to store names/related information about names you are uncertain about and names not yet identified to the species level. This information can be used to attach a species identification (with an `ELCODE`) in the future.|
-| **Comments**   |  Note to AC CDC: Use this field to store information about ecological communities that lack ELCODES. See (https://github.com/atlanticcanadacdc/template/wiki/Standards-for-complex-observation-types)[Standards for complex observation types] for more information about `COMMUNITY` data for communities that lack ELCODES.|
+| **Comments**   |  Note to AC CDC: Use this field to store information about ecological communities that lack ELCODES. See our [standards for complex observation types](https://github.com/atlanticcanadacdc/template/wiki/Standards-for-complex-observation-types) for more information about `COMMUNITY` data for communities that lack ELCODES.|
 | **Examples**    |`Poa`,  `indet.`|
 | **Data type**   | TEXT |
 | **Length limit**   | 255 |
@@ -274,7 +274,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | -------------  |-------------|
 | **Definition** | Basis of coordinates and/or remark upon extent |
 | **Comments**   |  Be as concise as possible.     |
-| **Examples**   | `phone GPS`, `Google Maps`|
+| **Examples**   | `phone GPS`, `Google Maps`, See [the _NOTELOCcoordinates controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#_noteloccoordinates-controlled-vocabulary) for permissible values|
 | **Data type**   | TEXT |
 | **Length limit**   | |
 | **Data validation restrictions**   | |
