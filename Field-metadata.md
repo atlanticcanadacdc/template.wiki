@@ -24,7 +24,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |    Can include ‘X’ characters for any digits that are uncertain. When the observation was made for multiple, known, years between these dates submit a record for each known year. |
 | **Examples**   | `2021`, `199X`, `19XX` |
 | **Data type**   | TEXT |
-| **Length limit**   | |
+| **Length limit**   | 4|
 | **Data validation restrictions**   | **Allow:** Text length **Data:** equal to **Length:** 4 |
 | **Internal or external use**   |Both internal and external use |
 | **Required field**   | Yes. This gets loaded into our database. |
