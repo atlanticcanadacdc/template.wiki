@@ -1,42 +1,36 @@
-# ABSENCE DATA/NEGATIVE DATA IN PROGRESS
+# Absence Data/Negative Data 
+**Note: this standard is in progress**
  
-Temporary solution:
+## Temporary solution
 
-Field Name
-AC CDC Standards/Notes/Examples
-NAMEtemp
-Genus species [ABSENT]
-
-If the observation is tied to an existing record:
-Genus species [ABSENT; old record IDNUM]
-
-e.g.,
-Platanthera hookeri [ABSENT; old record 625173]
-OBDESC
-If the observation is tied to an existing record, enter this text in the existing record OBDESC field:
-[site searched by observer on OBDATE but species not seen. DM_INITIALS DATE_OBDESC_NOTE_ADDED]
-
-e.g.,
-[site searched by Don McLelland on 2021 06 19 but species not seen. JEP 2021 09 20]
+## Field standards
+| Field Name|AC CDC Standards and Notes|Examples|
+| -------------  |-------------|-------------|
+| `NAMEtemp`   |  `Genus species [ABSENT]`<br/>If the observation is tied to an existing record:`Genus species [ABSENT; old record IDNUM]`| <br/>`Platanthera hookeri [ABSENT; old record 625173]`   |
+| `OBDESC`  | If the observation is tied to an existing record, enter this text in the existing record OBDESC field:<br/>`site searched by observer on OBDATE but species not seen. DM_INITIALS DATE_OBDESC_NOTE_ADDED`|`site searched by Don McLelland on 2021 06 19 but species not seen. JEP 2021 09 20`|
 
 
 
-BIRD OBSERVATIONS - non-eBird Data IN PROGRESS
-e.g., point counts, incidental observations
+# Bird Observations - non-eBird Data
+**Note: this standard is in progress**
+
+_e.g., point counts, incidental observations_
  
-Case 1. True location of bird:
-Coordinates – location of bird
-[Locuncm] - the estimated magnitude of error in the coordinates assigned to the true location (i.e,. error in GPS + error in correctly plotting position)
-[NOTEloc] – “coordinates are location of bird”
+**Case 1. True location of bird:**
+_Coordinates _– location of bird
+[`Locuncm`] - the estimated magnitude of error in the coordinates assigned to the true location (i.e., error in GPS + error in correctly plotting position)
+[`NOTEloc`] – “coordinates are location of bird”
  
-Case 2. Bird detected within some distance of a known location (e.g., point count survey)
-Coordinates – location of survey station
-[Locuncm] - the estimated distance of the bird from the survey station
-[NOTEloc] – “coordinates are location from which bird was observed, not location of bird” – or – “coordinates are of survey station”
+**Case 2. Bird detected within some distance of a known location (e.g., point count survey)**
+_Coordinates _– location of a survey station
+[`Locuncm`] - the estimated distance of the bird from the survey station
+[`NOTEloc`] – “coordinates are location from which bird was observed, not the location of bird” – or – “coordinates are of survey station”
  
  
 
-ECOLOGICAL COMMUNITIES IN PROGRESS
+# Ecological Communities
+**Note: this standard is in progress**
+
 Field Name
 Description
 Required?
