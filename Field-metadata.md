@@ -1,5 +1,5 @@
 Jump to sections:
-[Identifier](#identifier), [When](#when), [What](#what), [Who](#who), [Where](#where), [Observation details](#observation-details), [Collection data](#collection-data), [Notes](#notes)
+[Identifier](#identifier), [When](#when), [What](#what), [Who](#who), [Where](#where), [Observation details](#observation-details), [Collection data](#collection-data), [Notes](#notes), [Reference attributes](#reference-attributes)
 
 Jump to fields: [`REFNUM`](#REFNUM), [`YYYY`](#YYYY), [`MM`](#MM), [`DD`](#DD), [`yyyy2`](#yyyy2), [`mm2`](#mm2), [`dd2`](#dd2), [`OBDATE`](#OBDATE), [`obDATEverbatim`](#obDATEverbatim), [`OBTIME`](#OBTIME), [`OBTIMEend`](#OBTIMEend), [`SCNAME`](#SCNAME), [`COMMON NAME`](#common-name), [`ELCODE`](#ELCODE), [`NAMETEMP`](#NAMETEMP), [`NOTETAX`](#NOTETAX), [`OBSERVER`](#OBSERVER), [`IDENTBY`](#IDENTBY), [`LATDEC`](#LATDEC), [`LONDEC`](#LONDEC), [`LATDEC2`](#LATDEC2), [`LONDEC2`](#LONDEC2), [`_NOTELOCcoordinates`](#_NOTELOCcoordinates), [`LOCUNCM`](#LOCUNCM), [`_NOTELOClocuncm`](#_NOTELOClocuncm), [`SURVEYSITE`](#SURVEYSITE), [`_NOTELOCsurveysite`](#_NOTELOCsurveysite), [`DIRECTIONS`](#DIRECTIONS), [`_NOTELOCdirections`](#_NOTELOCdirections), [`SITECODE`](#SITECODE), [`ELEVmin`](#ELEVmin), [`OBEVID`](#OBEVID), [`OBABUN`](#OBABUN), [`OBABUNSITE`](#OBABUNSITE), [`OBCOUNT`](#OBCOUNT), [`OBASSP`](#OBASSP), [`OBDESC`](#OBDESC), [`OBACTIV`](#OBACTIV), [`OBPHEN`](#OBPHEN), [`OBSEX`](#OBSEX), [`OBDATA`](#OBDATA), [`HABITAT`](#HABITAT), [`OBTHREAT`](#OBTHREAT), [`GENDESC`](#GENDESC), [`ENVIRONMENTAL`](#ENVIRONMENTAL), [`URL`](#URL), [`PROJECT`](#PROJECT), [`PROTOCOL`](#PROTOCOL), [`COLLECTION`](#COLLECTION), [`COLLNUM`](#COLLNUM), [`COLLDUP`](#COLLDUP), [`ACCNUM`](#ACCNUM), [`NOTE1`](#NOTE1), [`NOTE2`](#NOTE2), [`NOTE3`](#NOTE3), [`RUID`](#RUID), [`BESTSOURCE`](#BESTSOURCE), [`importFile`](#importFile), [`EDITION`](#EDITION), [`MAINHIST`](#MAINHIST)
 
@@ -679,7 +679,7 @@ Ensure there is no redundancy across Observation fields.
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No |
 
-# Reference Attributes
+# Reference attributes
 ## `RUID`
 |           |     `RUID`     |
 | -------------  |-------------|
