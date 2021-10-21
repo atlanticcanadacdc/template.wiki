@@ -11,7 +11,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   | If the field is used consistently by observers, it can be used to join, merge or relate records to existing records in our database. It can also be used by the observer to match data to personal datasets.      |
 | **Examples**   | `TP1234`, `NS-RP025-2_617`, `Tupper-Barrens_525`|
 | **Data type**   | TEXT |
-| **Length limit**   | |
+| **Length limit**   |255 |
 | **Data validation restrictions**   | Each `REFNUM` value must be unique. |
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | Yes. Data Manager can add if not present |
@@ -493,14 +493,31 @@ Ensure there is no redundancy across Observation fields.
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No |
 
+## `OBDATA`
+| |`OBDATA`|
+| -------------  |-------------|
+| **Definition** |Compiled observation data|
+| **Comments**   |  Automatically compiled from `OBABUN, OBCOUNT, OBPHEN, OBACTIV, OBASSP, OBDESC, SIZE, OBSIZE, OBSEX`   |
+| **Examples**   | |
+| **Data type**   | |
+| **Length limit**   |255 |
+| **Data validation restrictions**   | |
+| **Internal or external use**   | Internal use only|
+| **Required field**   | No |
+
+
 ## `HABITAT`
 |           |    `HABITAT`     |
 | -------------  |-------------|
 | **Definition** | Habitat in which the taxon was found |
-| **Comments**   |       |
+| **Comments**   |  Microhabitat, including lichen substrate, can be entered here as:
+`Substrate: ...` |
 | **Examples**   |`gravel island in river` |
 | **Data type**   | TEXT |
+| **Length limit**   |255 |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `OBTHREAT`
 |           |    `OBTHREAT`     |
@@ -508,17 +525,36 @@ Ensure there is no redundancy across Observation fields.
 | **Definition** | Information about natural or anthropogenic threats to the identified taxon at the place it was observed |
 | **Comments**   |       |
 | **Examples**   |`numerous ATV tracks through nesting area`, `tree harvesting edge of swamp`, `vegetation control under powerline` |
+| **Length limit**   | |
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
+
+## `GENDESC`
+| |`GENDESC`|
+| -------------  |-------------|
+| **Definition** |Compiled General Description data|
+| **Comments**   | compiled from Habitat, ecology (3 entries), LocUseCls (2011), SOILcode (added to all recs)    |
+| **Examples**   | |
+| **Data type**   |TEXT |
+| **Length limit**   |255 |
+| **Data validation restrictions**   | |
+| **Internal or external use**   | Internal use only|
+| **Required field**   | No |
+
 
 ## `ENVIRONMENTAL`
 |           |   `ENVIRONMENTAL`      |
 | -------------  |-------------|
 | **Definition** | A general field for any environmental conditions it is deemed valuable to retain |
-| **Comments**   |  Cloud cover, temperature, wind     |
+| **Comments**   |  Cloud cover, temperature, wind.      |
 | **Examples**   | `temp: 23C; cloud cover: partial`|
 | **Data type**   | TEXT |
+| **Length limit**   |255 |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `URL`
 |           |    `URL`      |
@@ -527,25 +563,34 @@ Ensure there is no redundancy across Observation fields.
 | **Comments**   |  For the record, not for a photo associated with the record     |
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `PROJECT`
 |           |    `PROJECT`      |
 | -------------  |-------------|
 | **Definition** | Name for project for which the data were collected.  |
-| **Comments**   |   Helpful for sorting collections of data in our database   |
+| **Comments**   |   Helpful for sorting collections of data in our database. This information is not always present in the citation field, SURVEYSITE, NOTE1 or NOTE2 fields   |
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No, but helps find collections of data in our database |
 
 ## `PROTOCOL`
 |           |    `PROTOCOL`      |
 | -------------  |-------------|
 | **Definition** | Type of survey used for data collection |
 | **Comments**   |   This provides an indication of biases and level of search effort    |
-| **Examples**   | See **Data validation restrictions**  
+| **Examples**   | See [the PROTOCOL controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#protocol-controlled-vocabulary) for allowable values.
 | **Data type**   | LOWERCASE TEXT |
+| **Length limit**   | |
 | **Data validation restrictions**   | See [the PROTOCOL controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#protocol-controlled-vocabulary) for allowable values.|
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 # Collection data
 ## `COLLECTION`
@@ -555,16 +600,22 @@ Ensure there is no redundancy across Observation fields.
 | **Comments**   | Abbreviated as: {ACAD, MICH, NBM…}       |
 | **Examples**   |`NFM`, `ACAD, NSPM` `UNB`|
 | **Data type**   | TEXT |
+| **Length limit**   |255 |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `COLLNUM`
 |           |   `COLLNUM`       |
 | -------------  |-------------|
 | **Definition** | Field or collection number assigned by the observer |
-| **Comments**   |       |
+| **Comments**   | This can be used as `REFUNUM` if it provides a unique ID for all records in the dataset      |
 | **Examples**   |`TP1234`, `3907`, `6365322-22-NOWA` |
 | **Data type**   | TEXT |
+| **Length limit**   |255 |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `COLLDUP`
 |           |     `COLLDUP`     |
@@ -573,7 +624,10 @@ Ensure there is no redundancy across Observation fields.
 | **Comments**   |       |
 | **Examples**   | `1`, `2`|
 | **Data type**   | POSITIVE INTEGER |
+| **Length limit**   |255 |
 | **Data validation restrictions**   |  **Allow:** Whole number **Data:** greater than **Minimum:** 0|
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `ACCNUM`
 |           |   `ACCNUM`       |
@@ -582,8 +636,10 @@ Ensure there is no redundancy across Observation fields.
 | **Comments**   |       |
 | **Examples**   |`NBM-00484`, `B144361`, `OBS504457741` |
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Data validation restrictions**   | |
-
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 # Notes
 ## `NOTE1`
@@ -593,7 +649,11 @@ Ensure there is no redundancy across Observation fields.
 | **Comments**   |  Ensure these do not contain values that fit in other standard fields    |
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   |255 |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
+
 
 ## `NOTE2`
 |           |    `NOTE2`      |
@@ -602,7 +662,10 @@ Ensure there is no redundancy across Observation fields.
 | **Comments**   |   Ensure these do not contain values that fit in other standard fields      |
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   |255 |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `NOTE3`
 |           |    `NOTE3`      |
@@ -611,7 +674,10 @@ Ensure there is no redundancy across Observation fields.
 | **Comments**   |   Ensure these do not contain values that fit in other standard fields      |
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   |255 |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 # Reference Attributes
 ## `RUID`
@@ -650,7 +716,7 @@ Ensure there is no redundancy across Observation fields.
 ## `EDITION`
 |           |     `EDITION`     |
 | -------------  |-------------|
-| **Definition** |edition of the dataset|
+| **Definition** |Edition of the dataset|
 | **Comments**   |This now gets loaded to offload some work previously performed by FileMaker|
 | **Examples**   |`JLC 2017 04 13` |
 | **Data type**   | TEXT |
