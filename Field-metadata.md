@@ -225,37 +225,49 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 |           |    `LATDEC`      |
 | -------------  |-------------|
 | **Definition** | Latitude of observation in Decimal Degrees |
-| **Comments**   |       |
+| **Comments**   |   5 decimal places are required for observation to be plotted with ~1m accuracy. If converting from other formats and 5 decimal places are not used, the record will be shifted from true location    |
 | **Examples**   |`42.12345` |
 | **Data type**   | DECIMAL NUMBER |
+| **Length limit**   | |
 | **Data validation restrictions**   | **Allow:** Decimal **Data:** between **Minimum:** -90 **Maximum:** 90 |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | Yes. Imprecision in location can be expressed in the `LOCUNCM` field |
 
 ## `LONDEC`
 |           |     LONDEC     |
 | -------------  |-------------|
 | **Definition** | Longitude of observation in Decimal Degrees |
-| **Comments**   |       |
+| **Comments**   |  5 decimal places are required for observation to be plotted with ~1m accuracy. If converting from other formats and 5 decimal places are not used, the record will be shifted from true location     |
 | **Examples**   |`-64.12345` |
 | **Data type**   | DECIMAL NUMBER |
+| **Length limit**   | |
 | **Data validation restrictions**   | **Allow:** Decimal **Data:** between **Minimum:** -180 **Maximum:** 180 |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | Yes. Imprecision in location can be expressed in the `LOCUNCM` field |
 
 ## `LATDEC2`
 |           |     `LATDEC2`     |
 | -------------  |-------------|
 | **Definition** | If observation is a linear transect, add end point here |
-| **Comments**   |       |
+| **Comments**   |    If this field contains a value, `LATDEC` must also have a value   |
 | **Examples**   |`42.12345` |
 | **Data type**   | DECIMAL NUMBER |
+| **Length limit**   | |
 | **Data validation restrictions**   | **Allow:** Decimal **Data:** between **Minimum:** -90 **Maximum:** 90 |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `LONDEC2`
 |           |     `LONDEC2`   |
 | -------------  |-------------|
 | **Definition** | If observation is a linear transect, add end point here |
-| **Comments**   |       |
+| **Comments**   |    If this field contains a value, `LONDEC` must also have a value    |
 | **Examples**   |`-64.12345` |
 | **Data type**   | DECIMAL NUMBER |
+| **Length limit**   | |
 | **Data validation restrictions**   | **Allow:** Decimal **Data:** between **Minimum:** -180 **Maximum:** 180 |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No|
 
 ## `_NOTELOCcoordinates`
 |           |   `_NOTELOCcoordinates`       |
@@ -264,7 +276,10 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |  Be as concise as possible.     |
 | **Examples**   | `geolocation from GPS`, `COORDS: phone`|
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `LOCUNCM`
 |           |     `LOCUNCM`     |
@@ -273,7 +288,10 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |Use '10' for GPS locations|
 | **Examples**   | `10`, `50`, `500`, `1000` |
 | **Data type**   | POSITIVE INTEGER |
+| **Length limit**   | |
 | **Data validation restrictions**   | **Allow:** Whole number **Data:** greater than or equal to **Minimum:** 10 |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `_NOTELOClocuncm`
 |           |     `_NOTELOClocuncm`     |
@@ -282,16 +300,23 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |  Be as concise as possible.     |
 | **Examples**   |`LOCUNCM: est. by AC CDC; phone GPS` |
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `SURVEYSITE`
 |           |     `SURVEYSITE`     |
 | -------------  |-------------|
-| **Definition** | Major landmark: permanent town or land feature nearby. Single placename of general locality, especially designated or proposed Protected Area. |
-| **Comments**   |    No abbreviations. `SURVEYSITE` must be a placename. |
+| **Definition** | Single placename of general locality, especially designated or proposed Protected Areas. Good survey sites are major landmarks: permanent town or land features nearby.  |
+| **Comments**   |    No abbreviations. `SURVEYSITE` must be a placename.<br/>If blank: <ul><li>The nearest locality in the Canadian Geographic names database could be used; there is an ArcGIS routine for this</li><li>If assigned by CDC add a note in `NOTEloc`: `SURVEYSITE set by AC CDC as nearest CGNDB locality`</li><li>If `LOCUNCM` is high (how high?) a `SURVEYSITE` should not be assigned by the script</li></ul>|
 | **Examples**   | `Saint John River` |
 | **Data type**   | TEXT |
+| **Length limit**   |255|
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
+
 
 ## `_NOTELOCsurveysite`
 |           |    `_NOTELOCsurveysite`      |
@@ -300,16 +325,23 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |  Be as concise as possible.      |
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `DIRECTIONS`
 |           |     `DIRECTIONS`     |
 | -------------  |-------------|
 | **Definition** | Detailed instructions for re-finding observation. Distance and direction from a landmark |
-| **Comments**   |       |
+| **Comments**   |   If not provided, can be added by AC CDC script for observations with `LOCUNCM` <= 100. If added by script add to `NOTELOC`: `Directions generated by AC CDC script`    |
 | **Examples**   | `S of Gagetown, 100m upstream from mouth of Mud Creek` |
 | **Data type**   | TEXT |
+| **Length limit**   | 255|
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
+
 
 ## `_NOTELOCdirections`
 |           |   `_NOTELOCdirections`       |
@@ -318,7 +350,10 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |   Be as concise as possible.     |
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   | 255|
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `SITECODE`
 |           |    `SITECODE`      |
@@ -327,26 +362,36 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |   Helps link observation back to data provider's study sites    |
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   ||
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
+
 
 ## `ELEVmin`
 |           |    `ELEVmin`      |
 | -------------  |-------------|
 | **Definition** |Elevation in metres  |
-| **Comments**   |    Should be integer between 0 and 820 if in Maritimes   |
+| **Comments**   |    Should be integer between 0 and 820 if in Maritimes. Note for AC CDC: This could be added from a Maritimes DEM during `add spatial attributes` script   |
 | **Examples**   |`70`, `152`, `30`, `9` |
 | **Data type**   | POSITIVE INTEGER |
+| **Length limit**   | |
 | **Data validation restrictions**   | **Allow:** Whole number **Data:** greater than or equal to **Minimum:** 0 |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 # Observation details
 ## `OBEVID`
 |           |    `OBEVID`      |
 | -------------  |-------------|
 | **Definition** | Nature of the evidence associated with the observation  |
-| **Comments**   |  Default is ‘sight record’     |
-| **Examples**   | See **Data validation restrictions**  
+| **Comments**   |  Default is `sight record`     |
+| **Examples**   | See [the OBEVID controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obevid-controlled-vocabulary) for allowable values.
 | **Data type**   | LOWERCASE TEXT |
+| **Length limit**   | 255 |
 | **Data validation restrictions**   | See [the OBEVID controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obevid-controlled-vocabulary) for allowable values. |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `OBABUN`
 |           |    `OBABUN `   |
