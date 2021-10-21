@@ -302,7 +302,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |       |
 | **Examples**   | See **Data validation restrictions**  
 | **Data type**   | LOWERCASE TEXT |
-| **Data validation restrictions**   | See [the OBABUN controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabun-controlled-vocabulary) for allowable values`|
+| **Data validation restrictions**   | See [the OBABUN controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabun-controlled-vocabulary) for allowable values.|
 
 ## `OBABUNSITE`
 |           |    `OBABUNSITE`      |
@@ -311,7 +311,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |       |
 | **Examples**   | See **Data validation restrictions**  
 | **Data type**   | LOWERCASE TEXT |
-| **Data validation restrictions**   | See [the OBABUNSITE controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabunsite-controlled-vocabulary) for allowable values`|
+| **Data validation restrictions**   | See [the OBABUNSITE controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabunsite-controlled-vocabulary) for allowable values.|
 
 ## `OBCOUNT`
 |           |   `OBCOUNT`      |
