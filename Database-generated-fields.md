@@ -11,6 +11,9 @@ Jump to fields:
 | **Comments**   |     |
 | **Examples**   | |
 | **Data type**   | |
+| **Length limit**   | |
+| **Internal or external use**   | |
+| **Internal use required**   | |
 
 
 # What
@@ -34,6 +37,7 @@ Jump to fields:
 Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Internal or external use**   | Internal use |
 | **Internal use required**   | No. This gets Inherited in FM from the observation’s ELCODE|
 
@@ -44,6 +48,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Comments**   | Nature Serve Specifications|
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Internal or external use**   | Internal use |
 | **Internal use required**   | No. This gets Inherited in FM from the observation’s ELCODE|
 
@@ -54,6 +59,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Comments**   | Nature Serve Specifications. Accents...|
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. This gets Inherited in FM from the observation’s ELCODE|
 
@@ -78,6 +84,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Comments**   | |
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. Added by Data Manager|
 
@@ -91,6 +98,7 @@ When LOCUNCM <=15 = Negligible
 When LOCUNCM >15 = Areal – Estimated |
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. Added by Data Manager|
 
@@ -108,6 +116,7 @@ Under 15 m = very high
  |
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. Added by Data Manager|
 
@@ -118,6 +127,7 @@ Under 15 m = very high
 | **Comments**   | {unknown} is the only value we use.|
 | **Examples**   | |
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Internal or external use**   | Internal use |
 | **Internal use required**   |No. Added by Data Manager|
 
