@@ -2,6 +2,7 @@ Jump to sections:
 [Identifier](#identifier), [When](#when), [What](#what), [Who](#who), [Where](#where), [Observation details](#observation-details), [Collection data](#collection-data), [Notes](#notes)
 
 Jump to fields: 
+[IDNUM](#IDNUM), [MCODE](#MCODE), [GNAME](#GNAME), `NNAME {SCINAME}`(#nname), [COMNAME](#COMNAME), [NOMCOMMUN](#NOMCOMMUN), [SUBNAT](#SUBNAT), [CONFEATYPE](#CONFEATYPE), [LOCUNCTYPE](#LOCUNCTYPE), [REPRACCU](#REPRACCU), [CONFCOMP](#CONFCOMP), [GENDESC](#GENDESC)
 
 # Identifier
 ## `IDNUM`
@@ -13,7 +14,7 @@ Jump to fields:
 | **Data type**   | |
 | **Length limit**   | |
 | **Internal or external use**   |Internal use only |
-| **Internal use required**   | |
+| **Required field**   | |
 
 
 # What
@@ -26,7 +27,7 @@ Jump to fields:
 | **Data type**   | TEXT |
 | **Length limit**   | 8 |
 | **Internal or external use**   | Internal use only |
-| **Internal use required**   | No. automatically generated in FM |
+| **Required field**   | No. Automatically generated in FM |
 
 ## `GNAME`
 | |`GNAME`|
@@ -37,7 +38,7 @@ Jump to fields:
 | **Data type**   | |
 | **Length limit**   | |
 | **Internal or external use**   | |
-| **Internal use required**   | |
+| **Required field**  | |
 
 ## `NNAME {SCINAME}`
 |           |     `NNAME {SCINAME}`     |
@@ -49,7 +50,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Data type**   | TEXT |
 | **Length limit**   | |
 | **Internal or external use**   |  Internal use only |
-| **Internal use required**   | No. This gets Inherited in FM from the observation’s ELCODE|
+| **Required field**   | No. This gets Inherited in FM from the observation’s ELCODE|
 
 ## `COMNAME`
 |           |     `COMNAME`     |
@@ -60,7 +61,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Data type**   | TEXT |
 | **Length limit**   | |
 | **Internal or external use**   |  Internal use only |
-| **Internal use required**   | No. This gets Inherited in FM from the observation’s ELCODE|
+| **Required field**   | No. This gets Inherited in FM from the observation’s ELCODE|
 
 ## `NOMCOMMUN`
 |           |     `NOMCOMMUN`     |
@@ -71,7 +72,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Data type**   | TEXT |
 | **Length limit**   | |
 | **Internal or external use**   | Internal use only  |
-| **Internal use required**   |No. This gets Inherited in FM from the observation’s ELCODE|
+| **Required field**  |No. This gets Inherited in FM from the observation’s ELCODE|
 
 # Where
 ## `SUBNAT`
@@ -83,7 +84,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Data type**   | TEXT |
 | **Length limit**   | 2 |
 | **Internal or external use**   |  Internal use only  |
-| **Internal use required**   |No. This gets added to record by data manager with script (based on coordinates)…but required if checking whether ELCODE-PR exists in EST|
+| **Required field**  |No. This gets added to record by data manager with script (based on coordinates)…but required if checking whether ELCODE-PR exists in EST|
 
 # Observation details
 ## Accuracy/Quality Attributes
@@ -96,7 +97,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Data type**   | TEXT |
 | **Length limit**   | |
 | **Internal or external use**   |  Internal use only  |
-| **Internal use required**   |No. Added by Data Manager|
+| **Required field**   |No. Added by Data Manager|
 
 ### `LOCUNCTYPE`
 |           |     `LOCUNCTYPE`     |
@@ -107,7 +108,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Data type**   | TEXT |
 | **Length limit**   | |
 | **Internal or external use**   |  Internal use only |
-| **Internal use required**   |No. Added by Data Manager|
+| **Required field**  |No. Added by Data Manager|
 
 ### `REPRACCU`
 |           |     `REPRACCU`     |
@@ -118,7 +119,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Data type**   | TEXT |
 | **Length limit**   | |
 | **Internal or external use**   |  Internal use only  |
-| **Internal use required**   |No. Added by Data Manager|
+| **Required field**  |No. Added by Data Manager|
 
 ### `CONFCOMP`
 |           |     `CONFCOMP`     |
@@ -129,7 +130,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Data type**   | TEXT |
 | **Length limit**   | |
 | **Internal or external use**   |  Internal use only  |
-| **Internal use required**   |No. Added by Data Manager|
+| **Required field**  |No. Added by Data Manager|
 
 ## Environmental Attributes
 ### `GENDESC`
@@ -141,6 +142,4 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Data type**   | TEXT |
 | **Length limit**   | 255 |
 | **Internal or external use**   | Internal use only  |
-| **Internal use required**   |No. |
-
-## Reference Attributes
+| **Required field**   |No. |
