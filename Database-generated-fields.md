@@ -12,7 +12,7 @@ Jump to fields:
 | **Examples**   | |
 | **Data type**   | |
 | **Length limit**   | |
-| **Internal or external use**   | |
+| **Internal or external use**   |Internal use only |
 | **Internal use required**   | |
 
 
@@ -25,7 +25,7 @@ Jump to fields:
 | **Examples**   |  |
 | **Data type**   | TEXT |
 | **Length limit**   | 8 |
-| **Internal or external use**   | Internal use |
+| **Internal or external use**   | Internal use only |
 | **Internal use required**   | No. automatically generated in FM |
 
 
@@ -38,7 +38,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | |
-| **Internal or external use**   | Internal use |
+| **Internal or external use**   |  Internal use only |
 | **Internal use required**   | No. This gets Inherited in FM from the observation’s ELCODE|
 
 ## `COMNAME`
@@ -49,7 +49,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | |
-| **Internal or external use**   | Internal use |
+| **Internal or external use**   |  Internal use only |
 | **Internal use required**   | No. This gets Inherited in FM from the observation’s ELCODE|
 
 ## `NOMCOMMUN`
@@ -60,7 +60,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | |
-| **Internal or external use**   | Internal use |
+| **Internal or external use**   | Internal use only  |
 | **Internal use required**   |No. This gets Inherited in FM from the observation’s ELCODE|
 
 # Where
@@ -72,7 +72,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | 2 |
-| **Internal or external use**   | Internal use |
+| **Internal or external use**   |  Internal use only  |
 | **Internal use required**   |No. This gets added to record by data manager with script (based on coordinates)…but required if checking whether ELCODE-PR exists in EST|
 
 # Observation details
@@ -85,7 +85,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | |
-| **Internal or external use**   | Internal use |
+| **Internal or external use**   |  Internal use only  |
 | **Internal use required**   |No. Added by Data Manager|
 
 ### `LOCUNCTYPE`
@@ -99,7 +99,7 @@ When LOCUNCM >15 = Areal – Estimated |
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | |
-| **Internal or external use**   | Internal use |
+| **Internal or external use**   |  Internal use only |
 | **Internal use required**   |No. Added by Data Manager|
 
 ### `REPRACCU`
@@ -117,7 +117,7 @@ Under 15 m = very high
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | |
-| **Internal or external use**   | Internal use |
+| **Internal or external use**   |  Internal use only  |
 | **Internal use required**   |No. Added by Data Manager|
 
 ### `CONFCOMP`
@@ -128,7 +128,7 @@ Under 15 m = very high
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | |
-| **Internal or external use**   | Internal use |
+| **Internal or external use**   |  Internal use only  |
 | **Internal use required**   |No. Added by Data Manager|
 
 ## Environmental Attributes
@@ -140,7 +140,7 @@ Under 15 m = very high
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | 255 |
-| **Internal or external use**   | Internal use |
+| **Internal or external use**   | Internal use only  |
 | **Internal use required**   |No. |
 
 ## Reference Attributes
