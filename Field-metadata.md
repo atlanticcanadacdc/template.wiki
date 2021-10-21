@@ -276,7 +276,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |  Be as concise as possible.     |
 | **Examples**   | `phone GPS`, `Google Maps`, See [the _NOTELOCcoordinates controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#_noteloccoordinates-controlled-vocabulary) for permissible values|
 | **Data type**   | TEXT |
-| **Length limit**   | |
+| **Length limit**   |255 |
 | **Data validation restrictions**   | |
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No |
@@ -285,13 +285,13 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 |           |     `LOCUNCM`     |
 | -------------  |-------------|
 | **Definition** |Estimated horizontal uncertainty distance of location (metres)  |
-| **Comments**   |Use '10' for GPS locations|
+| **Comments**   |Use '10' for GPS locations. Use at least 100m if measurements are made using Google Maps/Google Earth.|
 | **Examples**   | `10`, `50`, `500`, `1000` |
 | **Data type**   | POSITIVE INTEGER |
 | **Length limit**   | |
 | **Data validation restrictions**   | **Allow:** Whole number **Data:** greater than or equal to **Minimum:** 10 |
 | **Internal or external use**   | Both internal and external use|
-| **Required field**   | No |
+| **Required field**   | Yes. Data cannot be loaded without this data|
 
 ## `_NOTELOClocuncm`
 |           |     `_NOTELOClocuncm`     |
@@ -300,7 +300,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |  Be as concise as possible.     |
 | **Examples**   |`LOCUNCM: est. by AC CDC; phone GPS` |
 | **Data type**   | TEXT |
-| **Length limit**   | |
+| **Length limit**   | 255|
 | **Data validation restrictions**   | |
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No |
@@ -325,7 +325,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |  Be as concise as possible.      |
 | **Examples**   | |
 | **Data type**   | TEXT |
-| **Length limit**   | |
+| **Length limit**   | 255|
 | **Data validation restrictions**   | |
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No |
@@ -378,7 +378,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Length limit**   | |
 | **Data validation restrictions**   | **Allow:** Whole number **Data:** greater than or equal to **Minimum:** 0 |
 | **Internal or external use**   | Both internal and external use|
-| **Required field**   | No |
+| **Required field**   | No|
 
 # Observation details
 ## `OBEVID`
@@ -415,10 +415,13 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 |           |   `OBCOUNT`      |
 | -------------  |-------------|
 | **Definition** | The number of individuals/units (e.g,. The number of adults, young, eggs) |
-| **Comments**   |   Use special characters like ~, +, < only when absolutely necessary.    |
+| **Comments**   |   Use special characters like ~, +, < only when absolutely necessary.  Omit phenological info in this field. E.g., ‘1 adult’ becomes `OBCOUNT`=1;`OBPHEN`=adult  |
 | **Examples**   | `10-50`, `1`, `>100` |
 | **Data type**   | POSITIVE INTEGER, sometimes TEXT |
+| **Length limit**   |255 |
 | **Data validation restrictions**   ||
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `OBASSP`
 |           |   `OBASSP`       |
