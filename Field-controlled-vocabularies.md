@@ -10,7 +10,7 @@
 `iNaturalist`
 
 ### Any combination of the above terms are acceptable if placed in alphabetical order and separated by a semi-colon `;`
-`specimen; photo`
+`photo; specimen`
 
 # `OBABUN` controlled vocabulary
 ### List of acceptable terms
