@@ -157,19 +157,25 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 |           | `OBSERVER`       |
 | -------------  |-------------|
 | **Definition** | Person who collected datum in field |
-| **Comments**   | Use this format: `lastname1, firstname1; lastname2, firstname2`. Use `unknown` only if the observer is confidently known to be unknown. Otherwise, use `blank`. If the first name or last name is missing, use a `?` to indicate a missing name. |
+| **Comments**   | Use this format: `lastname1, firstname1; lastname2, firstname2`. Use `unknown` only if the observer is confidently known to be unknown. Otherwise, use `blank`. If the first name or last name is missing, use a `?` to indicate a missing name. See [our people names standard](https://github.com/atlanticcanadacdc/template/wiki/General-data-standards#people-names) for more information. |
 | **Examples**   | `Blaney, Sean; Robinson, Sarah; Mazerolle, David`, `Blaney, Sean; et al.`, `unknown`, `<blank>`, `Cochran, ?` `Atlasser ID: <number>`, `Blaney, Sean; Robinson, Sarah; Mazerolle, David, plus 8 observers`|
 | **Data type**   | TEXT |
+| **Length limit**   | 255|
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No, but the credibility of observation should be suspect if no observer name is provided|
 
 ## `IDENTBY`
 |           |    `IDENTBY`     |
 | -------------  |-------------|
-| **Definition** | Person identifying record (esp. where diff. from observer) |
-| **Comments**   | If history of identification (e.g., changes over time), include this information here. Can contain dates and institution info. Format names as in [OBSERVER](#observer).|
+| **Definition** | Person identifying the record (especially where it is different from the observer) |
+| **Comments**   | If a history of identification exists (e.g., changes over time), include this information here. Can contain dates and institution info. Format names as in [OBSERVER](#observer).|
 | **Examples**   |`Blaney, Sean` |
 | **Data type**   | TEXT |
+| **Length limit**   | 255|
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No, but the credibility of the identification should be suspect if no name is provided|
 
 # Where
 ## `LATDEC`
