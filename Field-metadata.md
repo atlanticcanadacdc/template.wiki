@@ -293,7 +293,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |  Default is ‘sight record’     |
 | **Examples**   | See **Data validation restrictions**  
 | **Data type**   | LOWERCASE TEXT |
-| **Data validation restrictions**   | Allowable values are: `sight record`, `specimen`,`photo`,`specimen;photo`,`aural detection`,`sound recording`,`video recording`,`indirect (e.g., scat, pellets, tracks, browse)`,`perennial nest site`,`iNaturalist`|
+| **Data validation restrictions**   | See [the OBEVID controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obevid-controlled-vocabulary) for allowable values. |
 
 ## `OBABUN`
 |           |    `OBABUN `   |
@@ -302,7 +302,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |       |
 | **Examples**   | See **Data validation restrictions**  
 | **Data type**   | LOWERCASE TEXT |
-| **Data validation restrictions**   | Allowable values are: `abundant`,`locally common`,`scattered`,`rare`|
+| **Data validation restrictions**   | See [the OBABUN controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabun-controlled-vocabulary) for allowable values`|
 
 ## `OBABUNSITE`
 |           |    `OBABUNSITE`      |
@@ -311,7 +311,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |       |
 | **Examples**   | See **Data validation restrictions**  
 | **Data type**   | LOWERCASE TEXT |
-| **Data validation restrictions**   | Allowable values are: `common within survey site`,`rare within survey site`,`uncommon within survey site`|
+| **Data validation restrictions**   | See [the OBABUNSITE controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabunsite-controlled-vocabulary) for allowable values`|
 
 ## `OBCOUNT`
 |           |   `OBCOUNT`      |
@@ -419,7 +419,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |   This provides an indication of biases and level of search effort    |
 | **Examples**   | See **Data validation restrictions**  
 | **Data type**   | LOWERCASE TEXT |
-| **Data validation restrictions**   | Allowable values are: `incidental`,`point count`,`area search`,`trapping`,`songmeter`,`eBird - Incidental`,`eBird - Travelling`|
+| **Data validation restrictions**   | See [the PROTOCOL controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#protocol-controlled-vocabulary) for allowable values.|
 
 # Collection data
 ## `COLLECTION`
