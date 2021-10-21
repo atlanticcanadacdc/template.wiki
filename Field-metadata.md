@@ -381,6 +381,8 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Required field**   | No|
 
 # Observation details
+Ensure there is no redundancy across Observation fields.
+
 ## `OBEVID`
 |           |    `OBEVID`      |
 | -------------  |-------------|
@@ -398,24 +400,30 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | -------------  |-------------|
 | **Definition** | Verbal description of frequency with reference to the abundance at a specific point location |
 | **Comments**   |       |
-| **Examples**   | See **Data validation restrictions**  
+| **Examples**   |See [the OBABUN controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabun-controlled-vocabulary) for allowable values.
 | **Data type**   | LOWERCASE TEXT |
+| **Length limit**   | 255|
 | **Data validation restrictions**   | See [the OBABUN controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabun-controlled-vocabulary) for allowable values.|
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   |No|
 
 ## `OBABUNSITE`
 |           |    `OBABUNSITE`      |
 | -------------  |-------------|
 | **Definition** | Verbal description of frequency with reference to the larger survey area |
 | **Comments**   |       |
-| **Examples**   | See **Data validation restrictions**  
+| **Examples**   | See [the OBABUNSITE controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabunsite-controlled-vocabulary) for allowable values.
 | **Data type**   | LOWERCASE TEXT |
+| **Length limit**   | 255|
 | **Data validation restrictions**   | See [the OBABUNSITE controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabunsite-controlled-vocabulary) for allowable values.|
+| **Internal or external use**   ||
+| **Required field**   | |
 
 ## `OBCOUNT`
 |           |   `OBCOUNT`      |
 | -------------  |-------------|
 | **Definition** | The number of individuals/units (e.g,. The number of adults, young, eggs) |
-| **Comments**   |   Use special characters like ~, +, < only when absolutely necessary.  Omit phenological info in this field. E.g., ‘1 adult’ becomes `OBCOUNT`=1;`OBPHEN`=adult  |
+| **Comments**   |   Use special characters like ~, +, < only when absolutely necessary.  Omit phenological info in this field. E.g., ‘1 adult’ becomes `OBCOUNT`=1;`OBPHEN`=adult<br/>OBCOUNT vs OBDESC: <br/>1. clonal species: `obcount` = 200; `obdesc` = 200 shoots; 9000 flowers <br/> 2.  if only have flower count, `obcount` = `<blank>`, `obdesc` = `9000` flowers|
 | **Examples**   | `10-50`, `1`, `>100` |
 | **Data type**   | POSITIVE INTEGER, sometimes TEXT |
 | **Length limit**   |255 |
@@ -427,10 +435,14 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 |           |   `OBASSP`       |
 | -------------  |-------------|
 | **Definition** | Associated Species; species observed with taxon recorded |
-| **Comments**   |   Use scientific names; separate species by semicolon. Include host or nectaring plant species here if available; can also add to [`HABITAT`](#habitat) if deemed appropriate |
+| **Comments**   |   Use scientific names; separate species by semicolon. Include host or nectaring plant species here if available; can also add to [`HABITAT`](#habitat) if deemed appropriate. Use a semi-colon to separate OBASPP taxa. |
 | **Examples**   | `Abies balsamea; Picea rubens; Acer rubrum; Betula allegheniensis; Betula papyrifera; Onoclea sensibilis; Matteuccia struthiopteris`, `Leucodon brachypus`, `Thuja occidentalis; Betula papyrifera; Picea glauca`, `Nectaring on Malus pumila` |
 | **Data type**   | TEXT |
+| **Length limit**   |255 |
 | **Data validation restrictions**   ||
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
+
 
 ## `OBDESC`
 |           |     `OBDESC`     |
@@ -439,16 +451,22 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |   E.g., patch dimensions, number of clumps, interesting markings or state of individual, e.g. 'pregnant'. Behavior and activity go in [`OBACTIV`](#obactiv)    |
 | **Examples**   | `corticolous`, `collected incidentally with CJC 4129`, `only 1 or 2 populations oberved`|
 | **Data type**   | TEXT |
+| **Length limit**   |255 |
 | **Data validation restrictions**   ||
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `OBACTIV`
 |           |  `OBACTIV`        |
 | -------------  |-------------|
 | **Definition** | Activity or behavior observed |
-| **Comments**   |  For birds use formal MBBA breeding evidence statements found in file [OBACTIV_bird_strings.csv](OBACTIV_bird_strings.csv)     |
+| **Comments**   |  For birds use formal MBBA breeding evidence statements found in file [OBACTIV_bird_strings.csv](OBACTIV_bird_strings.csv). Include additional relevant activity following a semicolon.    |
 | **Examples**   | `just molted`, `Confirmed breeding: Adult carrying food. 5 adults hunting and bringing food back to nest sites`, `terrestrial, stationary, in sun`, `Nesting`, `mating` |
 | **Data type**   | TEXT |
+| **Length limit**   |255 |
 | **Data validation restrictions**   ||
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `OBPHEN`
 |           |   `OBPHEN`       |
@@ -457,7 +475,11 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |  Full names: adult, juvenile, immature     |
 | **Examples**   | `adult`, `mature`, `flowering`, `fruiting`, `senescent` |
 | **Data type**   | LOWERCASE TEXT |
+| **Length limit**   | 255|
 | **Data validation restrictions**   | Lowercase text only |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
+
 
 ## `OBSEX`
 |           |    `OBSEX`      |
@@ -466,7 +488,10 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |  Full words: male; female; 1 male, 2 females    |
 | **Examples**   | `female`, `male`, `1 male, 1 female`|
 | **Data type**   | LOWERCASE TEXT |
+| **Length limit**   | 255|
 | **Data validation restrictions**   | Lowercase text only |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `HABITAT`
 |           |    `HABITAT`     |
