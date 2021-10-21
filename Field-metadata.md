@@ -60,7 +60,10 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   | If your observation took place over a range of years, use this field for the end year. Use [`YYYY`](#yyyy) to record the start year of the range. |
 | **Examples**   | `2021`, `199X`, `19XX` |
 | **Data type**   | TEXT |
+| **Length limit**   | 4 |
 | **Data validation restrictions**   | **Allow:** Text length **Data:** equal to **Length:** 4 |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   |No|
 
 ## `mm2`
 |           |    `mm2`     |
@@ -69,7 +72,10 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   | If your observation took place over a range of months, use this field for the end month. Use [`MM`](#mm) to record the start month of the range.|
 | **Examples**   | `12`, `5` |
 | **Data type**   | TEXT |
+| **Length limit**   | 2 |
 | **Data validation restrictions**   | **Allow:** Text length **Data:** between **Minimum:** 1 **Maximum:** 2 |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   |No|
 
 ## `dd2`
 |           |    `dd2`     |
@@ -78,7 +84,23 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |If your observation took place over a range of days, use this field for the end day. Use [`DD`](#dd) to record the start day of the range.|
 | **Examples**   |`31`, `2` |
 | **Data type**   | TEXT |
+| **Length limit**   | 2 |
 | **Data validation restrictions**   | **Allow:** Text length **Data:** between **Minimum:** 1 **Maximum:** 2 |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   |No|
+
+## `OBDATE`
+| |`OBDATE`|
+| -------------  |-------------|
+| **Definition** | Complete date of observation in database form |
+| **Comments**   |  Two digits for month and day e.g., <br/>precise to day: `YYYY MM DD` <br/>precise to century: `YYXX XX XX` <br/>precise to range of years: `YYYY-YYYY MM DD` <br/>precise to range of months: `YYYY MM-MM DD`. Ensure you load the observation date, not the date the observation was reported to AC CDC. |
+| **Examples**   | |
+| **Data type**   | |
+| **Length limit**   | |
+| **Data validation restrictions**   | |
+| **Internal or external use**   | Internal use only |
+| **Required field**   | Internal use required |
+
 
 ## `obDATEverbatim`
 |           |    `obDATEverbatim`     |
@@ -87,25 +109,35 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   ||
 | **Examples**   |`spring 2010`, `collected sometime between 4 June and 23 July` |
 | **Data type**   | TEXT |
-| **Data validation restrictions**   |  |
+| **Length limit**   | |
+| **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `OBTIME`
 |           |    `OBTIME`     |
 | -------------  |-------------|
 | **Definition** | Time of observation of or start time of observation period |
-| **Comments**   | hh:mm or hh:mm:ss format. if time is a range of hours enter as: [OBTIME] = 19:00, [OBTIMEend] = 21:00. It time is in a UTC format, convert based on timezone in which the data were collected. |
-| **Example|
+| **Comments**   | hh:mm or hh:mm:ss format. if time is a range of hours enter as: [OBTIME] = 19:00, [OBTIMEend] = 21:00. If time is in a UTC format, convert based on the timezone in which the data were collected. <br/> Note to Data Managers: make sure that in Excel this field is coded as custom, `hh:mm` or `hh:mm:ss` for it to be properly loaded into the database, e.g., 
+01:43, 21:23., 21:23:04|
+| **Examples**   | |
 | **Data type**   | hh:mm or hh:mm:ss |
+| **Length limit**   |4 |
 | **Data validation restrictions**   |  |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 ## `OBTIMEend`
 |           |    `OBTIME`     |
 | -------------  |-------------|
 | **Definition** | End of observation period |
-| **Comments**   | hh:mm or hh:mm:ss format. if time is a range of hours enter as: [OBTIME] = 19:00, [OBTIMEend] = 21:00. It time is in a UTC format, convert based on timezone in which the data were collected. |
+| **Comments**   | hh:mm or hh:mm:ss format. if time is a range of hours enter as: [OBTIME] = 19:00, [OBTIMEend] = 21:00. It time is in a UTC format, convert based on timezone in which the data were collected. <br/> Note to Data Managers: FileMaker ‘time’ field |
 | **Examples**   | |
 | **Data type**   | hh:mm or hh:mm:ss |
+| **Length limit**   | 4|
 | **Data validation restrictions**   |  |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 # What
 ## `SCNAME`
