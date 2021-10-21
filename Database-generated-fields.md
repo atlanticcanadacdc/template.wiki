@@ -28,6 +28,16 @@ Jump to fields:
 | **Internal or external use**   | Internal use only |
 | **Internal use required**   | No. automatically generated in FM |
 
+## `GNAME`
+| |`GNAME`|
+| -------------  |-------------|
+| **Definition** |Nature Serve name|
+| **Comments**   |     |
+| **Examples**   | |
+| **Data type**   | |
+| **Length limit**   | |
+| **Internal or external use**   | |
+| **Internal use required**   | |
 
 ## `NNAME {SCINAME}`
 |           |     `NNAME {SCINAME}`     |
