@@ -26,3 +26,9 @@
 
 **Note: Any combination of the above terms are acceptable if placed in alphabetical order and separated by a semi-colon `;`**
 `point count; songmeter`
+
+# `_NOTELOCcoordinates` controlled vocabulary
+### List of acceptable terms
+`digital basemap`, `Google Maps`, `Google Earth`, `GPS track`, `smartphone map pin`, `phone GPS`, `phone`
+
+**Note: Any combination of the above terms are acceptable if placed in alphabetical order and separated by a semi-colon `;`**
