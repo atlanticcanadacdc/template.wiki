@@ -31,10 +31,10 @@ Exceptions:
 
 **Date standard issued:** 13 May, 2019
 
-## Expressing date imprecision:
+## Expressing date imprecision
 - use (uppercase) X values as placeholders for unknown elements of a date (eg., 201X 05 XX)
 
-## Date fields:
+## Date fields
 - a total of 7 date fields are in FileMaker and in our data entry spreadsheets:
 
 `obDATE1` [internal use only], `YYYY`, `MM`, and `DD`
@@ -59,3 +59,14 @@ Exceptions:
 - {`~`,`<`,`>`, `around`, `approx.`}
 - to make date values more usable, these should not be used; uncertainty and ranges would get incorporated in the fields above
 
+# Text data
+
+Be as concise as possible. Use lowercase text.
+
+Example 1
+* **Not concise**: `Location uncertainty estimated by data manager based on GPS accuracy of an iPhone`
+* **Concise**: `LOCUNCM estimated by AC CDC; phone GPS`
+
+Example 2
+* **Not concise**: `Coordinates taken from observer's phone`
+* **Concise**: `COORDS: phone`
