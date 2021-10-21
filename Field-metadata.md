@@ -525,7 +525,7 @@ Ensure there is no redundancy across Observation fields.
 | **Definition** | Information about natural or anthropogenic threats to the identified taxon at the place it was observed |
 | **Comments**   |       |
 | **Examples**   |`numerous ATV tracks through nesting area`, `tree harvesting edge of swamp`, `vegetation control under powerline` |
-| **Length limit**   | |
+| **Length limit**   |255 |
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
 | **Internal or external use**   | Both internal and external use|
