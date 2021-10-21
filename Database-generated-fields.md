@@ -143,3 +143,16 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Length limit**   | 255 |
 | **Internal or external use**   | Internal use only  |
 | **Required field**   |No. |
+
+## Notes
+### `GENCOM`
+| |`GENCOM`|
+| -------------  |-------------|
+| **Definition** |Compiled General comments data|
+| **Comments**   |Compiled from `NOTETAX, NOTELOC, NOTE1, NOTE2, NOTE3`     |
+| **Examples**   | |
+| **Data type**   |TEXT |
+| **Length limit**   |255 |
+| **Data validation restrictions**   | |
+| **Internal or external use**   |Internal use only|
+| **Required field**   | No. automatically generated in FM|
