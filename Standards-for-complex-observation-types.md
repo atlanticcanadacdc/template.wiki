@@ -79,6 +79,19 @@ _Non-taxa and non-ecological community natural and anthropogenic features_
 _E.g., iNaturalist, Facebook, Bug Guide, eBird, Moth Photographers Group_
 
 ## iNaturalist
-
+|Field Name|Description|Required?|Data Type|Length|
+|---|---|---|---|---|
+|`OBSERVER`|**If known:** observer name in standard format (see above)<br/>**If unknown:** “iNaturalist user: “&user_login| |   |   |
+|`URL`|Of the observation if available (not the photo). E.g., `https://www.inaturalist.org/observations/15854706`, where the final number is the iNat observation ID|Yes, if available|text|255|
+|`URL_IMAGE`|URL of an image associated with the observation. E.g., `https://static.inaturalist.org/photos/39395777/medium.jpeg?1558351332`|No|text|255|
+|`ACCNUM`|The iNaturalist observation ID preceded by ‘iNat’: E.g., `iNat15854706`|Yes, to avoid duplicates in database|text|   |
+|`OBEVID`|`iNaturalist`. This can be concatenated with other evidence categories, separated by a semicolon|Yes|text|   |
+|`PROJECT`|`iNaturalist`|No|text|   |
+|`COLLECTION`|Abbreviated as `iNat`|Yes|text|   |
+|`COLLNUM`|Do not use.|   |text|   |
+|`LOCUNCM`|   |   |integer|   |
+|`SURVEYSITE`|Single placename; optionally, use script to set as nearest CGNDB locality. Should not use for records with LOCUNCM > _.|   |text|255|
+|`DIRECTIONS`|Generate with CDC script. Should not use for records with LOCUNCM > 100.|   |text|255|
 
 ## eBird - IN PROGRESS
+TBD.
