@@ -9,7 +9,7 @@
 `perennial nest site`
 `iNaturalist`
 
-### Any combination of the above terms are acceptable if separated by a semi-colon `;`
+### Any combination of the above terms are acceptable if placed in alphabetical order and separated by a semi-colon `;`
 `specimen; photo`
 
 # `OBABUN` controlled vocabulary
@@ -23,3 +23,6 @@
 # `PROTOCOL` controlled vocabulary
 ### List of acceptable terms
 `incidental`, `point count`, `area search`, `trapping`, `songmeter`, `eBird – Incidental`, `eBird - Travelling`
+
+### Any combination of the above terms are acceptable if placed in alphabetical order and separated by a semi-colon `;`
+`point count; songmeter`
