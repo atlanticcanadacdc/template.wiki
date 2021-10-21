@@ -274,7 +274,7 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | -------------  |-------------|
 | **Definition** | Basis of coordinates and/or remark upon extent |
 | **Comments**   |  Be as concise as possible.     |
-| **Examples**   | `geolocation from GPS`, `COORDS: phone`|
+| **Examples**   | `phone GPS`, `Google Maps`|
 | **Data type**   | TEXT |
 | **Length limit**   | |
 | **Data validation restrictions**   | |
