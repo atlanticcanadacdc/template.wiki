@@ -133,8 +133,8 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 ## `NAMETEMP`
 |           |   `NAMETEMP`       |
 | -------------  |-------------|
-| **Definition** | Temporary name. Use this field to store names you are uncertain about and names not yet identified to the species level, and related information. This information can be used to attach a species identification (with an `ELCODE`) in the future.|
-| **Comments**   |  Use this field to store information about ecological communities that lack ELCODES. See (https://github.com/atlanticcanadacdc/template/wiki/Standards-for-complex-observation-types)[Standards for complex observation types] for more information about `COMMUNITY` data for communities that lack ELCODES.|
+| **Definition** | Temporary name. Use this field to store names/related information about names you are uncertain about and names not yet identified to the species level. This information can be used to attach a species identification (with an `ELCODE`) in the future.|
+| **Comments**   |  Note to AC CDC: Use this field to store information about ecological communities that lack ELCODES. See (https://github.com/atlanticcanadacdc/template/wiki/Standards-for-complex-observation-types)[Standards for complex observation types] for more information about `COMMUNITY` data for communities that lack ELCODES.|
 | **Examples**    |`Poa`,  `indet.`|
 | **Data type**   | TEXT |
 | **Length limit**   | 255 |
