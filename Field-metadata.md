@@ -144,18 +144,20 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 |           |    `NOTETAX`      |
 | -------------  |-------------|
 | **Definition** | Relevant information on identification |
-| **Comments**   | A description of how the identification was made. This can include physical attributes of the individual used to support the identification.   Would include chemical tests used in lichen identification. If AC CDC staff make changes to ID, details are included here. If changed by others (e.g., herbarium) could go in IDENTBY.   |
+| **Comments**   | A description of how the identification was made. This can include physical attributes of the individual used to support the identification.   This would include chemical tests used in lichen identification. If AC CDC staff make changes to ID, details are included here. If changed by others (e.g., herbarium) could go in `IDENTBY`.   |
 | **Examples**   | `orig. ID C. subdentata (=C. spinigera)`, `Hypericum boreale/mutilum` |
 | **Data type**   | TEXT |
 | **Length limit**   | 255 |
 | **Data validation restrictions**   | |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | No |
 
 # Who
 ## `OBSERVER`
 |           | `OBSERVER`       |
 | -------------  |-------------|
 | **Definition** | Person who collected datum in field |
-| **Comments**   | Use this format `lastname1, firstname1; lastname2, firstname2`. Use `unknown` only if the observer is confidently known to be unknown. Otherwise, use `blank`. If the first name or last name is missing, use a `?` to indicate a missing name. |
+| **Comments**   | Use this format: `lastname1, firstname1; lastname2, firstname2`. Use `unknown` only if the observer is confidently known to be unknown. Otherwise, use `blank`. If the first name or last name is missing, use a `?` to indicate a missing name. |
 | **Examples**   | `Blaney, Sean; Robinson, Sarah; Mazerolle, David`, `Blaney, Sean; et al.`, `unknown`, `<blank>`, `Cochran, ?` `Atlasser ID: <number>`, `Blaney, Sean; Robinson, Sarah; Mazerolle, David, plus 8 observers`|
 | **Data type**   | TEXT |
 | **Data validation restrictions**   | |
