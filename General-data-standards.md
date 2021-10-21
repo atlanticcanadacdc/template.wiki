@@ -29,3 +29,33 @@ Exceptions:
 
 # Dates
 
+**Date standard issued:** 13 May, 2019
+
+## Expressing date imprecision:
+- use (uppercase) X values as placeholders for unknown elements of a date (eg., 201X 05 XX)
+
+## Date fields:
+- a total of 7 date fields are in FileMaker and in our data entry spreadsheets:
+
+`obDATE1` [internal use only], `YYYY`, `MM`, and `DD`
+- first, or only date observed
+- user can provide data in `OBDATE` format or in separate `YYYY`, `MM`, `DD` fields; all four values will be uploaded
+
+`obDATE2` [internal use only]
+- the last date observed or blank
+- since we very seldom have date range data, it might not be worth exporting `obDATE2` with all exports since it will almost always be empty (see `obDATE` below)
+- user can provide data in `OBDATE` format or in separate `YYYY2`, `MM2`, `DD2` fields
+
+`obDATEverbatim` [currently internal only]
+- this can hold any text description of the date or details about uncertainty
+- e.g., `spring 2010`, `collected sometime between 4 June and 23 July`
+- we can decide as a team whether this needs to be exported with data (it may be used more commonly than `obDATE2`, but likely still not very often)
+- alternatively, this could be concatenated into the `GENCOM` field (but we are trying to get rid of that concatenated field eventually)
+
+`obDATE` [sent to data requestors]
+- since `obDATE2` will most often be an empty exported field, `obDATE` will instead be generated automatically from `obDATE1` and `obDATE2` fields and be exported for all outgoing data
+
+special characters, qualifiers:
+- {`~`,`<`,`>`, `around`, `approx.`}
+- to make date values more usable, these should not be used; uncertainty and ranges would get incorporated in the fields above
+
