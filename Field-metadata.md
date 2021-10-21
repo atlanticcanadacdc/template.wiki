@@ -7,12 +7,14 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 ## `REFNUM`
 | |`REFNUM`|
 | -------------  |-------------|
-| **Definition** | Record ID (e.g., field or collection number) assigned by observer.|
+| **Definition** | Record ID (e.g., field or collection number) assigned by the observer.|
 | **Comments**   | If the field is used consistently by observers, it can be used to join, merge or relate records to existing records in our database. It can also be used by the observer to match data to personal datasets.      |
 | **Examples**   | `TP1234`, `NS-RP025-2_617`, `Tupper-Barrens_525`|
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Data validation restrictions**   | Each `REFNUM` value must be unique. |
-| **Internal use required**   | Yes. Data Manager can add if not present |
+| **Internal or external use**   | Both internal and external use|
+| **Required field**   | Yes. Data Manager can add if not present |
 
 # When
 ## `YYYY`
@@ -22,16 +24,22 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |    Can include ‘X’ characters for any digits that are uncertain. When the observation was made for multiple, known, years between these dates submit a record for each known year. |
 | **Examples**   | `2021`, `199X`, `19XX` |
 | **Data type**   | TEXT |
+| **Length limit**   | |
 | **Data validation restrictions**   | **Allow:** Text length **Data:** equal to **Length:** 4 |
+| **Internal or external use**   |Both internal and external use |
+| **Required field**   | Yes. This gets loaded into our database. |
 
 ## `MM`
 | |     `MM`    |
 | -------------  |-------------|
-| **Definition** | Month of observation |
-| **Comments**   | If missing use `XX`|
+| **Definition** | Month of observation. Allowable values from `1` to `12` |
+| **Comments**   | If missing use `XX`. If 2, `DD `< 30. If 4,6,9,11, `DD `<31|
 | **Examples**   | `12`, `XX`, `5` |
 | **Data type**   | TEXT |
+| **Length limit**   | 2|
 | **Data validation restrictions**   | **Allow:** Text length **Data:** between **Minimum:** 1 **Maximum:** 2 |
+| **Internal or external use**   | Both internal and external use |
+| **Required field**   | Yes. This gets loaded into our database. |
 
 ## `DD`
 |           |     `DD`     |
@@ -40,7 +48,10 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 | **Comments**   |If missing use `XX`|
 | **Examples**   | `31`, `2`, `XX` |
 | **Data type**   | TEXT |
+| **Length limit**   |2 |
 | **Data validation restrictions**   | **Allow:** Text length **Data:** between **Minimum:** 1 **Maximum:** 2 |
+| **Internal or external use**   | Both internal and external use |
+| **Required field**   | Yes. This gets loaded into our database. |
 
 ## `yyyy2`
 |           |   `yyyy2`      |
