@@ -26,10 +26,10 @@ Jump to fields:
 | **Internal use required**   | No. automatically generated in FM |
 
 
-## `NNAME {SCNAME}`
-|           |     `NNAME {SCNAME}`     |
+## `NNAME {SCINAME}`
+|           |     `NNAME {SCINAME}`     |
 | -------------  |-------------|
-| **Definition** | ACCDC use. scientific name of taxon given by reference |
+| **Definition** | ACCDC use. Scientific name of taxon given by reference |
 | **Comments**   | Nature Serve Specifications:
 Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Examples**   | |
