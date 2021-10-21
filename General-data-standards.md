@@ -55,7 +55,7 @@ Exceptions:
 `obDATE` [sent to data requestors]
 - since `obDATE2` will most often be an empty exported field, `obDATE` will instead be generated automatically from `obDATE1` and `obDATE2` fields and be exported for all outgoing data
 
-special characters, qualifiers:
+## Special characters and qualifiers
 - {`~`,`<`,`>`, `around`, `approx.`}
 - to make date values more usable, these should not be used; uncertainty and ranges would get incorporated in the fields above
 
