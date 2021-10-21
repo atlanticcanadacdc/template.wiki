@@ -133,10 +133,12 @@ Jump to fields: [`REFNUM`](#refnum), [`YYYY`](#yyyy), [`MM`](#mm), [`DD`](#dd), 
 ## `NAMETEMP`
 |           |   `NAMETEMP`       |
 | -------------  |-------------|
-| **Definition** | Temporary name. Use this field to store names you are uncertain about and names not yet identified to the species level.  |
-| **Comments**   |  Would include chemical tests used in lichen identification. If we make change to ID, details are included here. If changed by others (e.g., herbarium) could go in IDENTBY. |
+| **Definition** | Temporary name. Use this field to store names you are uncertain about and names not yet identified to the species level, and related information. This information can be used to attach a species identification (with an `ELCODE`) in the future.|
+| **Comments**   |  Would include chemical tests used in lichen identification. If we make changes to ID, details are included here. If changed by others (e.g., herbarium) could go in IDENTBY. 
+Use this field to store information about ecological communities that lack ELCODES. See (https://github.com/atlanticcanadacdc/template/wiki/Standards-for-complex-observation-types)[Standards for complex observation types] for more information about `COMMUNITY` data for communities that lack ELCODES.|
 | **Examples**    |`Poa`,  `indet.`|
 | **Data type**   | TEXT |
+| **Length limit**   | 255 |
 | **Data validation restrictions**    | |
 
 ## `NOTETAX`
