@@ -1,8 +1,8 @@
 Jump to sections:
-[Identifier](#identifier), [When](#when), [What](#what), [Who](#who), [Where](#where), [Observation details](#observation-details), [Environmental attributes](#Environmental-Attributes)
+[Identifier](#identifier), [When](#when), [What](#what), [Who](#who), [Where](#where), [Observation details](#observation-details), [Environmental attributes](#Environmental-Attributes), [`Notes`](#Notes)
 
 Jump to fields: 
-[`IDNUM`](#IDNUM), [`MCODE`](#MCODE), [`GNAME`](#GNAME), [`NNAME {SCINAME}`](#nname-sciname), [`COMNAME`](#COMNAME), [`NOMCOMMUN`](#NOMCOMMUN), [`SUBNAT`](#SUBNAT), [`CONFEATYPE`](#CONFEATYPE), [`LOCUNCTYPE`](#LOCUNCTYPE), [`REPRACCU`](#REPRACCU), [`CONFCOMP`](#CONFCOMP), [`GENDESC`](#GENDESC)
+[`IDNUM`](#IDNUM), [`MCODE`](#MCODE), [`GNAME`](#GNAME), [`NNAME {SCINAME}`](#nname-sciname), [`COMNAME`](#COMNAME), [`NOMCOMMUN`](#NOMCOMMUN), [`SUBNAT`](#SUBNAT), [`CONFEATYPE`](#CONFEATYPE), [`LOCUNCTYPE`](#LOCUNCTYPE), [`REPRACCU`](#REPRACCU), [`CONFCOMP`](#CONFCOMP), [`GENDESC`](#GENDESC), [`GENCOM`](#GENCOM)
 
 # Identifier
 ## `IDNUM`
