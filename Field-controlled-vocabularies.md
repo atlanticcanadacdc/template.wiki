@@ -1,5 +1,5 @@
 # `OBEVID` controlled vocabulary
-### List of terms
+### List of acceptable terms
 `specimen`
 `photo`
 `aural detection`
@@ -13,13 +13,13 @@
 `specimen; photo`
 
 # `OBABUN` controlled vocabulary
-### List of terms
+### List of acceptable terms
 `abundant`, `locally common`, `scattered`, `rare`
 
 # `OBABUNSITE` controlled vocabulary
-### List of terms
+### List of acceptable terms
 `common`, `rare`, `uncommon within survey site`
 
 # `PROTOCOL` controlled vocabulary
-### List of terms
+### List of acceptable terms
 `incidental`, `point count`, `area search`, `trapping`, `songmeter`, `eBird – Incidental`, `eBird - Travelling`
