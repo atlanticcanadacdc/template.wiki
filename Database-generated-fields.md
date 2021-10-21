@@ -68,7 +68,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 |           |     `SUBNAT`     |
 | -------------  |-------------|
 | **Definition** | Province|
-| **Comments**   | Nature Serve Specifications. Accents...|
+| **Comments**   | |
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | 2 |
@@ -92,10 +92,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 |           |     `LOCUNCTYPE`     |
 | -------------  |-------------|
 | **Definition** | Location Uncertainty Type. "Areal - Delimited" = contained within a specified landscape feature.|
-| **Comments**   |{Negligible, Areal - Estimated, Areal – Delimited, Linear}
- 
-When LOCUNCM <=15 = Negligible
-When LOCUNCM >15 = Areal – Estimated |
+| **Comments**   |{`Negligible`, `Areal - Estimated`, `Areal – Delimited`, `Linear`} <br/>When LOCUNCM <=15 = Negligible <br/>When LOCUNCM >15 = Areal – Estimated |
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | |
@@ -106,14 +103,7 @@ When LOCUNCM >15 = Areal – Estimated |
 |           |     `REPRACCU`     |
 | -------------  |-------------|
 | **Definition** | |
-| **Comments**   |{very high, high, medium, low, very low}
- 
-Under 15 m = very high
-16-56 m = high
-57-399 m = medium
-400-2800 m = low
-2800+ m = very low
- |
+| **Comments**   |{`very high`, `high`, `medium`, `low`, `very low`} <br />Under 15 m = very high <br />16-56 m = high<br /> 57-399 m = medium <br />400-2800 m = low <br />2800+ m = very low|
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | |
@@ -124,7 +114,7 @@ Under 15 m = very high
 |           |     `CONFCOMP`     |
 | -------------  |-------------|
 | **Definition** | |
-| **Comments**   | {unknown} is the only value we use.|
+| **Comments**   | {`unknown`} is the only value we use.|
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | |
