@@ -1,6 +1,5 @@
 # Atlantic Canada Conservation Data Centre Data Dictionary
 
-* [[Home]]
 * [[Field metadata]]
 * [[Field controlled vocabularies]]
 * [[General data standards]]
