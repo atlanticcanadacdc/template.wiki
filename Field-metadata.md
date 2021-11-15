@@ -129,8 +129,7 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 |           |    `OBTIME`     |
 | -------------  |-------------|
 | **Definition** | Time of observation of or start time of observation period. From GPS waypoint, if available; generally not important. |
-| **Comments**   | `hh:mm` or `hh:mm:ss` format. If time is a range of hours enter as: `OBTIME` = `19:00`, `OBTIMEend` = `21:00`. If time is in a UTC format, convert based on the timezone in which the data were collected. <br/> Note to Data Managers: make sure that in Excel this field is coded as custom, `hh:mm` or `hh:mm:ss` for it to be properly loaded into the database, e.g., 
-`01:43`, `21:23`, `21:23:04`|
+| **Comments**   | `hh:mm` or `hh:mm:ss` format. If time is a range of hours enter as: `OBTIME` = `19:00`, `OBTIMEend` = `21:00`. If time is in a UTC format, convert based on the timezone in which the data were collected. <br/> Note to Data Managers: make sure that in Excel this field is coded as custom, `hh:mm` or `hh:mm:ss` for it to be properly loaded into the database, e.g., `01:43`, `21:23`, `21:23:04`|
 | **Examples**   | |
 | **Data type**   | hh:mm or hh:mm:ss |
 | **Length limit**   |4 |
