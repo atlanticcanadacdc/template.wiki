@@ -128,9 +128,9 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 ## `OBTIME`
 |           |    `OBTIME`     |
 | -------------  |-------------|
-| **Definition** | Time of observation of or start time of observation period |
-| **Comments**   | hh:mm or hh:mm:ss format. if time is a range of hours enter as: [OBTIME] = 19:00, [OBTIMEend] = 21:00. If time is in a UTC format, convert based on the timezone in which the data were collected. <br/> Note to Data Managers: make sure that in Excel this field is coded as custom, `hh:mm` or `hh:mm:ss` for it to be properly loaded into the database, e.g., 
-01:43, 21:23., 21:23:04|
+| **Definition** | Time of observation of or start time of observation period. From GPS waypoint, if available; generally not important. |
+| **Comments**   | `hh:mm` or `hh:mm:ss` format. If time is a range of hours enter as: `OBTIME` = `19:00`, `OBTIMEend` = `21:00`. If time is in a UTC format, convert based on the timezone in which the data were collected. <br/> Note to Data Managers: make sure that in Excel this field is coded as custom, `hh:mm` or `hh:mm:ss` for it to be properly loaded into the database, e.g., 
+`01:43`, `21:23`, `21:23:04`|
 | **Examples**   | |
 | **Data type**   | hh:mm or hh:mm:ss |
 | **Length limit**   |4 |
@@ -279,7 +279,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 |           |    `IDENTBY`     |
 | -------------  |-------------|
 | **Definition** | Person identifying the record (especially where it is different from the observer) |
-| **Comments**   | If a history of identification exists (e.g., changes over time), include this information here. Can contain dates and institution info. Format names as in [OBSERVER](#observer).|
+| **Comments**   | If a history of identification exists (e.g., changes over time), include this information here. Can contain dates and institution info. Format names as in [OBSERVER](#observer). Only fill in if identified to species|
 | **Examples**   |`Blaney, Sean` |
 | **Data type**   | TEXT |
 | **Length limit**   | 255|
@@ -436,7 +436,8 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 ## `ELEVmin`
 |           |    `ELEVmin`      |
 | -------------  |-------------|
-| **Definition** |Elevation in metres  |
+| **Definition** |Elevation in metres .from GPS waypoint, if available; generally not important
+ |
 | **Comments**   |    Should be integer between 0 and 820 if in Maritimes. Note for AC CDC: This could be added from a Maritimes DEM during `add spatial attributes` script   |
 | **Examples**   |`70`, `152`, `30`, `9` |
 | **Data type**   | POSITIVE INTEGER |
@@ -646,7 +647,7 @@ Ensure there is no redundancy across Observation fields.
 ## `PROJECT`
 |           |    `PROJECT`      |
 | -------------  |-------------|
-| **Definition** | Name for project for which the data were collected.  |
+| **Definition** | Name for project for which the data were collected. AC CDC: use project numbers from work outline. |
 | **Comments**   |   Helpful for sorting collections of data in our database. This information is not always present in the citation field, SURVEYSITE, NOTE1 or NOTE2 fields   |
 | **Examples**   | |
 | **Data type**   | TEXT |
@@ -729,7 +730,7 @@ Ensure there is no redundancy across Observation fields.
 |           |   `COLLNUM`       |
 | -------------  |-------------|
 | **Definition** | Field or collection number assigned by the observer |
-| **Comments**   | This can be used as `REFUNUM` if it provides a unique ID for all records in the dataset      |
+| **Comments**   | This can be used as `REFUNUM` if it provides a unique ID for all records in the dataset. Typically assigned after all data is in, sequentially by collection date/time |
 | **Examples**   |`TP1234`, `3907`, `6365322-22-NOWA` |
 | **Data type**   | TEXT |
 | **Length limit**   |255 |
@@ -740,7 +741,7 @@ Ensure there is no redundancy across Observation fields.
 ## `COLLDUP`
 |           |     `COLLDUP`     |
 | -------------  |-------------|
-| **Definition** | Number of duplicates of the specimen |
+| **Definition** | Number of duplicate specimens collected|
 | **Comments**   |       |
 | **Examples**   | `1`, `2`|
 | **Data type**   | POSITIVE INTEGER |
@@ -753,7 +754,7 @@ Ensure there is no redundancy across Observation fields.
 |           |   `ACCNUM`       |
 | -------------  |-------------|
 | **Definition** | Museum Accession number (assigned by museum/institution) |
-| **Comments**   |       |
+| **Comments**   |For iNaturalist data, unique iNat record number, preceded by `iNat`|
 | **Examples**   |`NBM-00484`, `B144361`, `OBS504457741` |
 | **Data type**   | TEXT |
 | **Length limit**   | |
