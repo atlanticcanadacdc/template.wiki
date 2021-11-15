@@ -474,7 +474,7 @@ Ensure there is no redundancy across Observation fields.
 ## `OBABUN`
 |           |    `OBABUN `   |
 | -------------  |-------------|
-| **Definition** | Verbal description of frequency with reference to the abundance at a specific point location |
+| **Definition** | Verbal description of frequency with reference to the abundance at a specific point location. Abundance at the precise location |
 | **Comments**   |       |
 | **Examples**   |See [the OBABUN controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabun-controlled-vocabulary) for allowable values.
 | **Data type**   | LOWERCASE TEXT |
@@ -498,7 +498,7 @@ Ensure there is no redundancy across Observation fields.
 ## `OBCOUNT`
 |           |   `OBCOUNT`      |
 | -------------  |-------------|
-| **Definition** | The number of individuals/units (e.g,. The number of adults, young, eggs) |
+| **Definition** | The number of individuals/units (e.g,. The number of adults, young, eggs). Preferably just number of units that could survive if severed from connected neighbors. Description such as `11 clumps`, `15 flowering stems` can go in `OBDESC`. |
 | **Comments**   |   Use special characters like ~, +, < only when absolutely necessary.  Omit phenological info in this field. E.g., ‘1 adult’ becomes `OBCOUNT`=1;`OBPHEN`=adult<br/>OBCOUNT vs OBDESC: <br/>1. clonal species: `obcount` = 200; `obdesc` = 200 shoots; 9000 flowers <br/> 2.  if only have flower count, `obcount` = `<blank>`, `obdesc` = `9000` flowers|
 | **Examples**   | `10-50`, `1`, `>100` |
 | **Data type**   | POSITIVE INTEGER, sometimes TEXT |
@@ -523,7 +523,7 @@ Ensure there is no redundancy across Observation fields.
 ## `OBDESC`
 |           |     `OBDESC`     |
 | -------------  |-------------|
-| **Definition** | Description of state, condition or appearance of individual/group |
+| **Definition** | Description of state, condition or appearance of individual/group. |
 | **Comments**   |   E.g., patch dimensions, number of clumps, interesting markings or state of individual, e.g. 'pregnant'. Behavior and activity go in [`OBACTIV`](#obactiv)    |
 | **Examples**   | `corticolous`, `collected incidentally with CJC 4129`, `only 1 or 2 populations oberved`|
 | **Data type**   | TEXT |
@@ -535,7 +535,7 @@ Ensure there is no redundancy across Observation fields.
 ## `OBACTIV`
 |           |  `OBACTIV`        |
 | -------------  |-------------|
-| **Definition** | Activity or behavior observed |
+| **Definition** | Activity or behavior observed. Breeding evidence for birds. |
 | **Comments**   |  For birds use formal MBBA breeding evidence statements found in file [OBACTIV_bird_strings.csv](OBACTIV_bird_strings.csv). Include additional relevant activity following a semicolon.    |
 | **Examples**   | `just molted`, `Confirmed breeding: Adult carrying food. 5 adults hunting and bringing food back to nest sites`, `terrestrial, stationary, in sun`, `Nesting`, `mating` |
 | **Data type**   | TEXT |
@@ -560,7 +560,7 @@ Ensure there is no redundancy across Observation fields.
 ## `OBSEX`
 |           |    `OBSEX`      |
 | -------------  |-------------|
-| **Definition** | Gender of taxon |
+| **Definition** | Sex of individuals observed, if relevant |
 | **Comments**   |  Full words: male; female; 1 male, 2 females    |
 | **Examples**   | `female`, `male`, `1 male, 1 female`|
 | **Data type**   | LOWERCASE TEXT |
@@ -586,8 +586,7 @@ Ensure there is no redundancy across Observation fields.
 |           |    `HABITAT`     |
 | -------------  |-------------|
 | **Definition** | Habitat in which the taxon was found |
-| **Comments**   |  Microhabitat, including lichen substrate, can be entered here as:
-`Substrate: ...` |
+| **Comments**   | Only needed for rare species & specimens. Microhabitat, including lichen substrate, can be entered here as: `Substrate: ...` |
 | **Examples**   |`gravel island in river` |
 | **Data type**   | TEXT |
 | **Length limit**   |255 |
