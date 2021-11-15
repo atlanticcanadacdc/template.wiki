@@ -4,6 +4,3 @@
 * [[Field controlled vocabularies]]
 * [[General data standards]]
 * [[Standards for complex observation types]]
-* Internal documentation
-   * [[Database generated fields]]
-   * [[Internal data standards]]
