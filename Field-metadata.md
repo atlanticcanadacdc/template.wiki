@@ -187,9 +187,9 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 ## `NAMETEMP`
 |           |   `NAMETEMP`       |
 | -------------  |-------------|
-| **Definition** | Temporary name. Use this field to store names/related information about names you are uncertain about and names not yet identified to the species level. This information can be used to attach a species identification (with an `ELCODE`) in the future.|
+| **Definition** | Temporary taxonomic name or description of taxon. Use this field to store names/related information about names you are uncertain about and names not yet identified to the species or subspecies/variety level. This information can be used to attach a species identification (with an `ELCODE`) in the future.|
 | **Comments**   |  Note to AC CDC: Use this field to store information about ecological communities that lack ELCODES. See our [standards for complex observation types](https://github.com/atlanticcanadacdc/template/wiki/Standards-for-complex-observation-types) for more information about `COMMUNITY` data for communities that lack ELCODES.|
-| **Examples**    |`Poa`,  `indet.`|
+| **Examples**    |`Poa`,  `indet.`, `Amelanchier sp.`|
 | **Data type**   | TEXT |
 | **Length limit**   | 255 |
 | **Data validation restrictions**    | |
@@ -197,7 +197,7 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 ## `NOTETAX`
 |           |    `NOTETAX`      |
 | -------------  |-------------|
-| **Definition** | Relevant information on identification |
+| **Definition** | Relevant information on identification, especially key features or uncertainty |
 | **Comments**   | A description of how the identification was made. This can include physical attributes of the individual used to support the identification.   This would include chemical tests used in lichen identification. If AC CDC staff make changes to ID, details are included here. If changed by others (e.g., herbarium) could go in `IDENTBY`.   |
 | **Examples**   | `orig. ID C. subdentata (=C. spinigera)`, `Hypericum boreale/mutilum` |
 | **Data type**   | TEXT |
@@ -448,9 +448,9 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 ## `SUBNAT`
 |           |     `SUBNAT`     |
 | -------------  |-------------|
-| **Definition** | Province|
+| **Definition** | Province (e.g., NB, NS, PE)|
 | **Comments**   | |
-| **Examples**   | |
+| **Examples**   |`NB`, `NS`, `PE `|
 | **Data type**   | TEXT |
 | **Length limit**   | 2 |
 | **Internal or external use**   |  Internal use only. Database generated field.  |
@@ -486,7 +486,7 @@ Ensure there is no redundancy across Observation fields.
 ## `OBABUNSITE`
 |           |    `OBABUNSITE`      |
 | -------------  |-------------|
-| **Definition** | Verbal description of frequency with reference to the larger survey area |
+| **Definition** | Verbal description of frequency with reference to the larger survey area. Abundance over the whole field site. |
 | **Comments**   |       |
 | **Examples**   | See [the OBABUNSITE controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabunsite-controlled-vocabulary) for allowable values.
 | **Data type**   | LOWERCASE TEXT |
@@ -880,3 +880,5 @@ where AJ is EDITION|
 | **Length limit**   | |
 | **Internal or external use**   | Internal use only |
 | **Internal use required**   | Yes. Added by Data Manager |
+
+
