@@ -1,7 +1,7 @@
 Jump to sections:
 [Identifier](#identifier), [When](#when), [What](#what), [Who](#who), [Where](#where), [Observation details](#observation-details), [Collection data](#collection-data), [Notes](#notes), [Reference attributes](#reference-attributes)
 
-Jump to fields: [`REFNUM`](#REFNUM), [`YYYY`](#YYYY), [`MM`](#MM), [`DD`](#DD), [`yyyy2`](#yyyy2), [`mm2`](#mm2), [`dd2`](#dd2), [`OBDATE`](#OBDATE), [`obDATEverbatim`](#obDATEverbatim), [`OBTIME`](#OBTIME), [`OBTIMEend`](#OBTIMEend), [`SCNAME`](#SCNAME), [`COMMON NAME`](#common-name), [`ELCODE`](#ELCODE), [`NAMETEMP`](#NAMETEMP), [`NOTETAX`](#NOTETAX), [`OBSERVER`](#OBSERVER), [`IDENTBY`](#IDENTBY), [`LATDEC`](#LATDEC), [`LONDEC`](#LONDEC), [`LATDEC2`](#LATDEC2), [`LONDEC2`](#LONDEC2), [`_NOTELOCcoordinates`](#_NOTELOCcoordinates), [`LOCUNCM`](#LOCUNCM), [`_NOTELOClocuncm`](#_NOTELOClocuncm), [`SURVEYSITE`](#SURVEYSITE), [`_NOTELOCsurveysite`](#_NOTELOCsurveysite), [`DIRECTIONS`](#DIRECTIONS), [`_NOTELOCdirections`](#_NOTELOCdirections), [`SITECODE`](#SITECODE), [`ELEVmin`](#ELEVmin), [`OBEVID`](#OBEVID), [`OBABUN`](#OBABUN), [`OBABUNSITE`](#OBABUNSITE), [`OBCOUNT`](#OBCOUNT), [`OBASSP`](#OBASSP), [`OBDESC`](#OBDESC), [`OBACTIV`](#OBACTIV), [`OBPHEN`](#OBPHEN), [`OBSEX`](#OBSEX), [`OBDATA`](#OBDATA), [`HABITAT`](#HABITAT), [`OBTHREAT`](#OBTHREAT), [`GENDESC`](#GENDESC), [`ENVIRONMENTAL`](#ENVIRONMENTAL), [`URL`](#URL), [`PROJECT`](#PROJECT), [`PROTOCOL`](#PROTOCOL), [`COLLECTION`](#COLLECTION), [`COLLNUM`](#COLLNUM), [`COLLDUP`](#COLLDUP), [`ACCNUM`](#ACCNUM), [`NOTE1`](#NOTE1), [`NOTE2`](#NOTE2), [`NOTE3`](#NOTE3), [`RUID`](#RUID), [`BESTSOURCE`](#BESTSOURCE), [`importFile`](#importFile), [`EDITION`](#EDITION), [`MAINHIST`](#MAINHIST)
+Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](#MM), [`DD`](#DD), [`yyyy2`](#yyyy2), [`mm2`](#mm2), [`dd2`](#dd2), [`OBDATE`](#OBDATE), [`obDATEverbatim`](#obDATEverbatim), [`OBTIME`](#OBTIME), [`OBTIMEend`](#OBTIMEend), [`SCNAME`](#SCNAME), [`COMMON NAME`](#common-name), [`ELCODE`](#ELCODE), [`NAMETEMP`](#NAMETEMP), [`NOTETAX`](#NOTETAX), [`MCODE`](#MCODE), [`GNAME`](#GNAME), [`NNAME {SCINAME}`](#nname-sciname), [`COMNAME`](#COMNAME), [`NOMCOMMUN`](#NOMCOMMUN), [`OBSERVER`](#OBSERVER), [`IDENTBY`](#IDENTBY), [`LATDEC`](#LATDEC), [`LONDEC`](#LONDEC), [`LATDEC2`](#LATDEC2), [`LONDEC2`](#LONDEC2), [`_NOTELOCcoordinates`](#_NOTELOCcoordinates), [`LOCUNCM`](#LOCUNCM), [`_NOTELOClocuncm`](#_NOTELOClocuncm), [`SURVEYSITE`](#SURVEYSITE), [`_NOTELOCsurveysite`](#_NOTELOCsurveysite), [`DIRECTIONS`](#DIRECTIONS), [`_NOTELOCdirections`](#_NOTELOCdirections), [`SITECODE`](#SITECODE), [`ELEVmin`](#ELEVmin), [`SUBNAT`](#SUBNAT), [`OBEVID`](#OBEVID), [`OBABUN`](#OBABUN), [`OBABUNSITE`](#OBABUNSITE), [`OBCOUNT`](#OBCOUNT), [`OBASSP`](#OBASSP), [`OBDESC`](#OBDESC), [`OBACTIV`](#OBACTIV), [`OBPHEN`](#OBPHEN), [`OBSEX`](#OBSEX), [`OBDATA`](#OBDATA), [`HABITAT`](#HABITAT), [`OBTHREAT`](#OBTHREAT), [`GENDESC`](#GENDESC), [`ENVIRONMENTAL`](#ENVIRONMENTAL), [`URL`](#URL), [`PROJECT`](#PROJECT), [`PROTOCOL`](#PROTOCOL), [`CONFEATYPE`](#CONFEATYPE), [`LOCUNCTYPE`](#LOCUNCTYPE), [`REPRACCU`](#REPRACCU), [`CONFCOMP`](#CONFCOMP), [`COLLECTION`](#COLLECTION), [`COLLNUM`](#COLLNUM), [`COLLDUP`](#COLLDUP), [`ACCNUM`](#ACCNUM), [`NOTE1`](#NOTE1), [`NOTE2`](#NOTE2), [`NOTE3`](#NOTE3), [`GENCOM`](#GENCOM), [`RUID`](#RUID), [`BESTSOURCE`](#BESTSOURCE), [`importFile`](#importFile), [`EDITION`](#EDITION), [`MAINHIST`](#MAINHIST)
 
 # Identifier
 ## `REFNUM`
@@ -15,6 +15,17 @@ Jump to fields: [`REFNUM`](#REFNUM), [`YYYY`](#YYYY), [`MM`](#MM), [`DD`](#DD), 
 | **Data validation restrictions**   | Each `REFNUM` value must be unique. |
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | Yes. Data Manager can add if not present |
+
+## `IDNUM`
+| |`IDNUM`|
+| -------------  |-------------|
+| **Definition** ||
+| **Comments**   |     |
+| **Examples**   | |
+| **Data type**   | |
+| **Length limit**   | |
+| **Internal or external use**   |Internal use only. Database generated field |
+| **Required field**   | |
 
 # When
 ## `YYYY`
@@ -195,6 +206,62 @@ Jump to fields: [`REFNUM`](#REFNUM), [`YYYY`](#YYYY), [`MM`](#MM), [`DD`](#DD), 
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No |
 
+## `MCODE`
+|           |    `MCODE`      |
+| -------------  |-------------|
+| **Definition** | 8 character ‘Museum Code’ (1 to 4 = genus, 5 to 8 = sp+ssp) |
+| **Comments**   |       |
+| **Examples**   |  |
+| **Data type**   | TEXT |
+| **Length limit**   | 8 |
+| **Internal or external use**   | Internal use only. Database generated field. |
+| **Required field**   | No. Automatically generated in FM |
+
+## `GNAME`
+| |`GNAME`|
+| -------------  |-------------|
+| **Definition** |Nature Serve name|
+| **Comments**   |     |
+| **Examples**   | |
+| **Data type**   | |
+| **Length limit**   | |
+| **Internal or external use**   | Database generated field. |
+| **Required field**  | |
+
+## `NNAME {SCINAME}`
+|           |     `NNAME {SCINAME}`     |
+| -------------  |-------------|
+| **Definition** | ACCDC use. Scientific name of taxon given by reference |
+| **Comments**   | Nature Serve Specifications:
+Genus + species (+ ssp. or var.), without authors; italics not necessary.|
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | |
+| **Internal or external use**   |  Internal use only. Database generated field. |
+| **Required field**   | No. This gets Inherited in FM from the observation’s ELCODE|
+
+## `COMNAME`
+|           |     `COMNAME`     |
+| -------------  |-------------|
+| **Definition** | English common name |
+| **Comments**   | Nature Serve Specifications|
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | |
+| **Internal or external use**   |  Internal use only. Database generated field. |
+| **Required field**   | No. This gets Inherited in FM from the observation’s ELCODE|
+
+## `NOMCOMMUN`
+|           |     `NOMCOMMUN`     |
+| -------------  |-------------|
+| **Definition** | French common name |
+| **Comments**   | Nature Serve Specifications. Accents...|
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | |
+| **Internal or external use**   | Internal use only. Database generated field.  |
+| **Required field**  |No. This gets Inherited in FM from the observation’s ELCODE|
+
 # Who
 ## `OBSERVER`
 |           | `OBSERVER`       |
@@ -317,7 +384,6 @@ Jump to fields: [`REFNUM`](#REFNUM), [`YYYY`](#YYYY), [`MM`](#MM), [`DD`](#DD), 
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No |
 
-
 ## `_NOTELOCsurveysite`
 |           |    `_NOTELOCsurveysite`      |
 | -------------  |-------------|
@@ -367,7 +433,6 @@ Jump to fields: [`REFNUM`](#REFNUM), [`YYYY`](#YYYY), [`MM`](#MM), [`DD`](#DD), 
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No |
 
-
 ## `ELEVmin`
 |           |    `ELEVmin`      |
 | -------------  |-------------|
@@ -379,6 +444,17 @@ Jump to fields: [`REFNUM`](#REFNUM), [`YYYY`](#YYYY), [`MM`](#MM), [`DD`](#DD), 
 | **Data validation restrictions**   | **Allow:** Whole number **Data:** greater than or equal to **Minimum:** 0 |
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No|
+
+## `SUBNAT`
+|           |     `SUBNAT`     |
+| -------------  |-------------|
+| **Definition** | Province|
+| **Comments**   | |
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | 2 |
+| **Internal or external use**   |  Internal use only. Database generated field.  |
+| **Required field**  |No. This gets added to record by data manager with script (based on coordinates)…but required if checking whether ELCODE-PR exists in EST|
 
 # Observation details
 Ensure there is no redundancy across Observation fields.
@@ -592,6 +668,63 @@ Ensure there is no redundancy across Observation fields.
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No |
 
+## Accuracy/Quality Attributes
+### `CONFEATYPE`
+|           |     `CONFEATYPE`     |
+| -------------  |-------------|
+| **Definition** | Conceptual Feature Type. Geometry representing the observation|
+| **Comments**   | |
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | |
+| **Internal or external use**   |  Internal use only. Database generated field.  |
+| **Required field**   |No. Added by Data Manager|
+
+### `LOCUNCTYPE`
+|           |     `LOCUNCTYPE`     |
+| -------------  |-------------|
+| **Definition** | Location Uncertainty Type. "Areal - Delimited" = contained within a specified landscape feature.|
+| **Comments**   |{`Negligible`, `Areal - Estimated`, `Areal – Delimited`, `Linear`} <br/>When LOCUNCM <=15 = Negligible <br/>When LOCUNCM >15 = Areal – Estimated |
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | |
+| **Internal or external use**   |  Internal use only. Database generated field. |
+| **Required field**  |No. Added by Data Manager|
+
+### `REPRACCU`
+|           |     `REPRACCU`     |
+| -------------  |-------------|
+| **Definition** | |
+| **Comments**   |{`very high`, `high`, `medium`, `low`, `very low`} <br />Under 15 m = very high <br />16-56 m = high<br /> 57-399 m = medium <br />400-2800 m = low <br />2800+ m = very low|
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | |
+| **Internal or external use**   |  Internal use only. Database generated field.  |
+| **Required field**  |No. Added by Data Manager|
+
+### `CONFCOMP`
+|           |     `CONFCOMP`     |
+| -------------  |-------------|
+| **Definition** | |
+| **Comments**   | {`unknown`} is the only value we use.|
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | |
+| **Internal or external use**   |  Internal use only. Database generated field.  |
+| **Required field**  |No. Added by Data Manager|
+
+## Environmental Attributes
+### `GENDESC`
+|           |     `GENDESC`     |
+| -------------  |-------------|
+| **Definition** | Compiled General Description data|
+| **Comments**   | compiled from Habitat, ecology (3 entries), LocUseCls (2011), SOILcode (added to all recs) |
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   | 255 |
+| **Internal or external use**   | Internal use only  |
+| **Required field**   |No. |
+
 # Collection data
 ## `COLLECTION`
 |           |   `COLLECTION`       |
@@ -678,6 +811,18 @@ Ensure there is no redundancy across Observation fields.
 | **Data validation restrictions**   | |
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No |
+
+## `GENCOM`
+| |`GENCOM`|
+| -------------  |-------------|
+| **Definition** |Compiled General comments data|
+| **Comments**   |Compiled from `NOTETAX, NOTELOC, NOTE1, NOTE2, NOTE3`     |
+| **Examples**   | |
+| **Data type**   |TEXT |
+| **Length limit**   |255 |
+| **Data validation restrictions**   | |
+| **Internal or external use**   |Internal use only. Database generated field|
+| **Required field**   | No. automatically generated in FM|
 
 # Reference attributes
 ## `RUID`
