@@ -32,7 +32,7 @@ Exceptions:
 **Date standard issued:** 13 May, 2019
 
 ## Expressing date imprecision
-- use (uppercase) X values as placeholders for unknown elements of a date (eg., 201X 05 XX)
+- use (uppercase) `X` values as placeholders for unknown elements of a date (eg., `201X 05 XX`)
 
 ## Date fields
 - a total of 7 date fields are in FileMaker and in our data entry spreadsheets:
