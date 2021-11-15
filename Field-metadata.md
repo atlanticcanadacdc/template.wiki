@@ -466,7 +466,7 @@ Ensure there is no redundancy across Observation fields.
 | **Examples**   | See [the OBEVID controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obevid-controlled-vocabulary) for allowable values.
 | **Data type**   | LOWERCASE TEXT |
 | **Length limit**   | 255 |
-| **Data validation restrictions**   | See [the OBEVID controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obevid-controlled-vocabulary) for allowable values. |
+| **Data validation restrictions**   | Lowercase text only. |
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No |
 
@@ -478,7 +478,7 @@ Ensure there is no redundancy across Observation fields.
 | **Examples**   |See [the OBABUN controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabun-controlled-vocabulary) for allowable values.
 | **Data type**   | LOWERCASE TEXT |
 | **Length limit**   | 255|
-| **Data validation restrictions**   | See [the OBABUN controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabun-controlled-vocabulary) for allowable values.|
+| **Data validation restrictions**   | Lowercase text only.|
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   |No|
 
@@ -490,7 +490,7 @@ Ensure there is no redundancy across Observation fields.
 | **Examples**   | See [the OBABUNSITE controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabunsite-controlled-vocabulary) for allowable values.
 | **Data type**   | LOWERCASE TEXT |
 | **Length limit**   | 255|
-| **Data validation restrictions**   | See [the OBABUNSITE controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#obabunsite-controlled-vocabulary) for allowable values.|
+| **Data validation restrictions**   | Lowercase text only.|
 | **Internal or external use**   ||
 | **Required field**   | |
 
@@ -662,7 +662,7 @@ Ensure there is no redundancy across Observation fields.
 | **Examples**   | See [the PROTOCOL controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#protocol-controlled-vocabulary) for allowable values.
 | **Data type**   | LOWERCASE TEXT |
 | **Length limit**   | |
-| **Data validation restrictions**   | See [the PROTOCOL controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#protocol-controlled-vocabulary) for allowable values.|
+| **Data validation restrictions**   | Lowercase text only.|
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No |
 
