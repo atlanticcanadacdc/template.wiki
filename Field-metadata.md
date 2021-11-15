@@ -713,18 +713,6 @@ Ensure there is no redundancy across Observation fields.
 | **Internal or external use**   |  Internal use only. Database generated field.  |
 | **Required field**  |No. Added by Data Manager|
 
-## Environmental Attributes
-### `GENDESC`
-|           |     `GENDESC`     |
-| -------------  |-------------|
-| **Definition** | Compiled General Description data|
-| **Comments**   | compiled from Habitat, ecology (3 entries), LocUseCls (2011), SOILcode (added to all recs) |
-| **Examples**   | |
-| **Data type**   | TEXT |
-| **Length limit**   | 255 |
-| **Internal or external use**   | Internal use only  |
-| **Required field**   |No. |
-
 # Collection data
 ## `COLLECTION`
 |           |   `COLLECTION`       |
