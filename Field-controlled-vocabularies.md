@@ -1,5 +1,6 @@
 # `OBEVID` controlled vocabulary
 ### List of acceptable terms
+`sight record`
 `specimen`
 `photo`
 `aural detection`
