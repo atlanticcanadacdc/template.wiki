@@ -89,7 +89,7 @@ _E.g., iNaturalist, Facebook, Bug Guide, eBird, Moth Photographers Group_
 |`PROJECT`|`iNaturalist`|No|text|   |
 |`COLLECTION`|Abbreviated as `iNat`|Yes|text|   |
 |`COLLNUM`|Do not use.|   |text|   |
-|`LOCUNCM`|   |   |integer|   |
+|`LOCUNCM`|When loading these into our database, we set at LOCUNCM 50 or 200 m|   |integer|   |
 |`SURVEYSITE`|Single placename; optionally, use script to set as nearest CGNDB locality. Should not use for records with LOCUNCM > _.|   |text|255|
 |`DIRECTIONS`|Generate with CDC script. Should not use for records with LOCUNCM > 100.|   |text|255|
 
