@@ -364,7 +364,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | -------------  |-------------|
 | **Definition** | Further information on location uncertainty  |
 | **Comments**   |  Be as concise as possible.     |
-| **Examples**   |`LOCUNCM: est. by AC CDC; phone GPS` |
+| **Examples**   |`estimated by AC CDC; phone GPS` |
 | **Data type**   | TEXT |
 | **Length limit**   | 255|
 | **Data validation restrictions**   | |
