@@ -868,3 +868,15 @@ where AJ is EDITION|
 | **Internal use required**   | Yes. Added by Data Manager |
 
 
+# Deprecated fields
+## `OWNER`
+|           |    `OWNER`      |
+| -------------  |-------------|
+| **Definition** | Crown vs. private; specific name of private owner if known and shareable |
+| **Comments**   |  |
+| **Examples**   | |
+| **Data type**   | TEXT |
+| **Length limit**   |255 |
+| **Data validation restrictions**   | |
+| **Internal or external use**   | Internal use|
+| **Required field**   | No |
