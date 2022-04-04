@@ -339,8 +339,8 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 |           |   `_NOTELOCcoordinates`       |
 | -------------  |-------------|
 | **Definition** | Basis of coordinates and/or remark upon extent |
-| **Comments**   |  Be as concise as possible.     |
-| **Examples**   | `phone GPS`, `Google Maps`, See [the _NOTELOCcoordinates controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#_noteloccoordinates-controlled-vocabulary) for permissible values|
+| **Comments**   |  Be as concise as possible. Waypoint numbers are permissible in this field, if relevant.    |
+| **Examples**   | `phone GPS`, `Google Maps`, See [the _NOTELOCcoordinates controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#_noteloccoordinates-controlled-vocabulary) for permissible values, `wpt 345`, `wpt 345-356`|
 | **Data type**   | TEXT |
 | **Length limit**   |255 |
 | **Data validation restrictions**   | |
