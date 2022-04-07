@@ -174,7 +174,7 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 |           |     `ELCODE`     |
 | -------------  |-------------|
 | **Definition** | Unique Element identification code |
-| **Comments**   | Also used for indirect types of evidence including tracks, scat, browse, perennial nests – if the identification is certain. Added my data manager later. |
+| **Comments**   | Also used for indirect types of evidence including tracks, scat, browse, perennial nests – if the identification is certain. Added by data manager later. |
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | 10-12 |
