@@ -535,7 +535,7 @@ Ensure there is no redundancy across Observation fields.
 |           |  `OBACTIV`        |
 | -------------  |-------------|
 | **Definition** | Activity or behavior observed. Breeding evidence for birds. |
-| **Comments**   |  For birds use formal MBBA breeding evidence statements found in file [OBACTIV_bird_strings.csv](OBACTIV_bird_strings.csv). Include additional relevant activity following a semicolon.    |
+| **Comments**   |  For birds use formal MBBA breeding evidence statements found in file [OBACTIV_bird_strings.csv](https://github.com/atlanticcanadacdc/template/blob/main/docs/OBACTIV_bird_strings.csv). Include additional relevant activity following a semicolon.    |
 | **Examples**   | `just molted`, `Confirmed breeding: Adult carrying food. 5 adults hunting and bringing food back to nest sites`, `terrestrial, stationary, in sun`, `Nesting`, `mating` |
 | **Data type**   | TEXT |
 | **Length limit**   |255 |
