@@ -357,7 +357,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Length limit**   | |
 | **Data validation restrictions**   | **Allow:** Whole number **Data:** greater than or equal to **Minimum:** 10 |
 | **Internal or external use**   | Both internal and external use|
-| **Required field**   | Yes. Data cannot be loaded without this data|
+| **Required field**   | Yes. Data cannot be loaded without this field completed|
 
 ## `_NOTELOClocuncm`
 |           |     `_NOTELOClocuncm`     |
