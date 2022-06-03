@@ -388,7 +388,7 @@ Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | -------------  |-------------|
 | **Definition** | Further information about survey site.  |
 | **Comments**   |  Be as concise as possible.      |
-| **Examples**   | |
+| **Examples**   |`SURVEYSITE set by AC CDC as nearest CGNDB locality` |
 | **Data type**   | TEXT |
 | **Length limit**   | 255|
 | **Data validation restrictions**   | |
