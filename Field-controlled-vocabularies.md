@@ -9,6 +9,7 @@
 `indirect (e.g., scat, pellets, tracks, browse)`
 `perennial nest site`
 `iNaturalist`
+`radio telemetry`
 
 **Note: Any combination of the above terms are acceptable if placed in alphabetical order and separated by a semi-colon `;`**
 `photo; specimen`
