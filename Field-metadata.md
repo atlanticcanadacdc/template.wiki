@@ -231,8 +231,7 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 |           |     `NNAME {SCINAME}`     |
 | -------------  |-------------|
 | **Definition** | ACCDC use. Scientific name of taxon given by reference |
-| **Comments**   | Nature Serve Specifications:
-Genus + species (+ ssp. or var.), without authors; italics not necessary.|
+| **Comments**   | Nature Serve Specifications: <br /> Genus + species (+ ssp. or var.), without authors; italics not necessary.|
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | |
