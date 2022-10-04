@@ -198,7 +198,7 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 | -------------  |-------------|
 | **Definition** | Relevant information on identification, especially key features or uncertainty |
 | **Comments**   | A description of how the identification was made. This can include physical attributes of the individual used to support the identification.   This would include chemical tests used in lichen identification. If AC CDC staff make changes to ID, details are included here. If changed by others (e.g., herbarium) could go in `IDENTBY`.   |
-| **Examples**   | `orig. ID C. subdentata (=C. spinigera)`, `Hypericum boreale/mutilum` |
+| **Examples**   | `orig. ID C. subdentata (=C. spinigera)`, `Hypericum boreale/mutilum`, `ID not confirmed` |
 | **Data type**   | TEXT |
 | **Length limit**   | 255 |
 | **Data validation restrictions**   | |
