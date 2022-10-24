@@ -496,7 +496,7 @@ Ensure there is no redundancy across Observation fields.
 ## `OBCOUNT`
 |           |   `OBCOUNT`      |
 | -------------  |-------------|
-| **Definition** | The number of individuals/units (e.g,. The number of adults, young, eggs). Preferably just number of units that could survive if severed from connected neighbors. Description such as `11 clumps`, `15 flowering stems`, `15 burrows` can go in `OBDESC`. |
+| **Definition** | The number of individuals/units (e.g,. The number of adults, young, eggs). Preferably just number of units that could survive if severed from connected neighbors. Description such as `11 clumps`, `15 flowering stems`, `15 burrows` can go in `OBDESC`. It is preferable to indicate the units of the count, if known, in `OBDESC` (e.g., `OBDESC`: `4 plants`, `OBCOUNT`:`4`.|
 | **Comments**   |   Use special characters like ~, +, < only when absolutely necessary.  Omit phenological info in this field. E.g., ‘1 adult’ becomes `OBCOUNT`=1;`OBPHEN`=adult<br/>OBCOUNT vs OBDESC: <br/>1. clonal species: `obcount` = `200`; `obdesc` = `200 shoots; 9000 flowers` <br/> 2.  if only have flower count, `obcount` = `<blank>`, `obdesc` = `9000 flowers`|
 | **Examples**   | `10-50`, `1`, `>100`,`50+` |
 | **Data type**   | POSITIVE INTEGER, sometimes TEXT |
