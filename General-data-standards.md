@@ -61,7 +61,7 @@ Exceptions:
 
 # Text data
 
-Be as concise as possible. Use lowercase text.
+Be as concise as possible without sacrificing the ability of data users to understand meaning. Use lowercase text. Avoid acronyms and abbreviations, when possible.
 
 Example 1
 * **Not concise**: `Location uncertainty estimated by data manager based on GPS accuracy of an iPhone`
@@ -69,7 +69,7 @@ Example 1
 
 Example 2
 * **Not concise**: `Coordinates taken from observer's phone`
-* **Concise**: `COORDS: phone`
+* **Concise**: `coordinates derived from phone`
 
 # Internal data standards
 ## Standard texts
