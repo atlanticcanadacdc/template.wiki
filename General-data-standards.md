@@ -61,7 +61,7 @@ Exceptions:
 
 # Text data
 
-Be as concise as possible without sacrificing the ability of data users to understand meaning. Use lowercase text. Avoid acronyms and abbreviations, when possible.
+Be as concise as possible, but do not sacrifice comprehension of the text (e.g., will data users understand the meaning?). Use lowercase text. Avoid acronyms and abbreviations, when possible.
 
 Example 1
 * **Not concise**: `Location uncertainty estimated by data manager based on GPS accuracy of an iPhone`
