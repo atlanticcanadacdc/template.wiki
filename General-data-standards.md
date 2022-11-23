@@ -68,8 +68,8 @@ Example 1
 * **Concise**: `LOCUNCM estimated by AC CDC; phone GPS`
 
 Example 2
-* **Not concise**: `Coordinates taken from observer's phone`
-* **Concise**: `coordinates derived from phone`
+* `Coordinates taken from observer's phone`
+* `coordinates derived from phone`
 
 # Internal data standards
 ## Standard texts
