@@ -1,7 +1,7 @@
 Jump to sections:
 [Identifier](#identifier), [When](#when), [What](#what), [Who](#who), [Where](#where), [Observation details](#observation-details), [Collection data](#collection-data), [Notes](#notes), [Reference attributes](#reference-attributes)
 
-Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](#MM), [`DD`](#DD), [`yyyy2`](#yyyy2), [`mm2`](#mm2), [`dd2`](#dd2), [`OBDATE`](#OBDATE), [`obDATEverbatim`](#obDATEverbatim), [`OBTIME`](#OBTIME), [`OBTIMEend`](#OBTIMEend), [`SCNAME`](#SCNAME), [`COMMON NAME`](#common-name), [`ELCODE`](#ELCODE), [`NAMETEMP`](#NAMETEMP), [`NOTETAX`](#NOTETAX), [`MCODE`](#MCODE), [`GNAME`](#GNAME), [`NNAME {SCINAME}`](#nname-sciname), [`COMNAME`](#COMNAME), [`NOMCOMMUN`](#NOMCOMMUN), [`OBSERVER`](#OBSERVER), [`IDENTBY`](#IDENTBY), [`LATDEC`](#LATDEC), [`LONDEC`](#LONDEC), [`LATDEC2`](#LATDEC2), [`LONDEC2`](#LONDEC2), [`_NOTELOCcoordinates`](#_NOTELOCcoordinates), [`LOCUNCM`](#LOCUNCM), [`_NOTELOClocuncm`](#_NOTELOClocuncm), [`SURVEYSITE`](#SURVEYSITE), [`_NOTELOCsurveysite`](#_NOTELOCsurveysite), [`DIRECTIONS`](#DIRECTIONS), [`_NOTELOCdirections`](#_NOTELOCdirections), [`SITECODE`](#SITECODE), [`ELEVmin`](#ELEVmin), [`SUBNAT`](#SUBNAT), [`OBEVID`](#OBEVID), [`OBABUN`](#OBABUN), [`OBABUNSITE`](#OBABUNSITE), [`OBCOUNT`](#OBCOUNT), [`OBASSP`](#OBASSP), [`OBDESC`](#OBDESC), [`OBACTIV`](#OBACTIV), [`OBPHEN`](#OBPHEN), [`OBSEX`](#OBSEX), [`OBDATA`](#OBDATA), [`HABITAT`](#HABITAT), [`OBTHREAT`](#OBTHREAT), [`GENDESC`](#GENDESC), [`ENVIRONMENTAL`](#ENVIRONMENTAL), [`URL`](#URL), [`PROJECT`](#PROJECT), [`PROTOCOL`](#PROTOCOL), [`CONFEATYPE`](#CONFEATYPE), [`LOCUNCTYPE`](#LOCUNCTYPE), [`REPRACCU`](#REPRACCU), [`CONFCOMP`](#CONFCOMP), [`COLLECTION`](#COLLECTION), [`COLLNUM`](#COLLNUM), [`COLLDUP`](#COLLDUP), [`ACCNUM`](#ACCNUM), [`NOTE1`](#NOTE1), [`NOTE2`](#NOTE2), [`NOTE3`](#NOTE3), [`GENCOM`](#GENCOM), [`RUID`](#RUID), [`BESTSOURCE`](#BESTSOURCE), [`importFile`](#importFile), [`EDITION`](#EDITION), [`MAINHIST`](#MAINHIST)
+Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](#MM), [`DD`](#DD), [`yyyy2`](#yyyy2), [`mm2`](#mm2), [`dd2`](#dd2), [`OBDATE`](#OBDATE), [`obDATEverbatim`](#obDATEverbatim), [`OBTIME`](#OBTIME), [`OBTIMEend`](#OBTIMEend), [`SCNAME`](#SCNAME), [`COMMON NAME`](#common-name), [`ELCODE`](#ELCODE), [`NAMETEMP`](#NAMETEMP), [`NOTETAX`](#NOTETAX), [`MCODE`](#MCODE), [`GNAME`](#GNAME), [`NNAME {SCINAME}`](#nname-sciname), [`COMNAME`](#COMNAME), [`NOMCOMMUN`](#NOMCOMMUN), [`OBSERVER`](#OBSERVER), [`IDENTBY`](#IDENTBY), [`CDCOBSERVER`](#CDCOBSERVER), [`LATDEC`](#LATDEC), [`LONDEC`](#LONDEC), [`LATDEC2`](#LATDEC2), [`LONDEC2`](#LONDEC2), [`_NOTELOCcoordinates`](#_NOTELOCcoordinates), [`LOCUNCM`](#LOCUNCM), [`_NOTELOClocuncm`](#_NOTELOClocuncm), [`SURVEYSITE`](#SURVEYSITE), [`_NOTELOCsurveysite`](#_NOTELOCsurveysite), [`DIRECTIONS`](#DIRECTIONS), [`_NOTELOCdirections`](#_NOTELOCdirections), [`SITECODE`](#SITECODE), [`ELEVmin`](#ELEVmin), [`SUBNAT`](#SUBNAT), [`OBEVID`](#OBEVID), [`OBABUN`](#OBABUN), [`OBABUNSITE`](#OBABUNSITE), [`OBCOUNT`](#OBCOUNT), [`OBASSP`](#OBASSP), [`OBDESC`](#OBDESC), [`OBACTIV`](#OBACTIV), [`OBPHEN`](#OBPHEN), [`OBSEX`](#OBSEX), [`OBDATA`](#OBDATA), [`HABITAT`](#HABITAT), [`OBTHREAT`](#OBTHREAT), [`GENDESC`](#GENDESC), [`ENVIRONMENTAL`](#ENVIRONMENTAL), [`URL`](#URL), [`PROJECT`](#PROJECT), [`PROTOCOL`](#PROTOCOL), [`CONFEATYPE`](#CONFEATYPE), [`LOCUNCTYPE`](#LOCUNCTYPE), [`REPRACCU`](#REPRACCU), [`CONFCOMP`](#CONFCOMP), [`COLLECTION`](#COLLECTION), [`COLLNUM`](#COLLNUM), [`COLLDUP`](#COLLDUP), [`ACCNUM`](#ACCNUM), [`NOTE1`](#NOTE1), [`NOTE2`](#NOTE2), [`NOTE3`](#NOTE3), [`GENCOM`](#GENCOM), [`RUID`](#RUID), [`BESTSOURCE`](#BESTSOURCE), [`importFile`](#importFile), [`EDITION`](#EDITION), [`MAINHIST`](#MAINHIST)
 
 # Identifier
 ## `REFNUM`
@@ -284,6 +284,18 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 | **Data validation restrictions**   | |
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No, but the credibility of the identification should be suspect if no name is provided|
+
+## `CDCOBSERVER`
+|           |    `CDCOBSERVER`     |
+| -------------  |-------------|
+| **Definition** | A field identifying AC CDC observers. It is used to identify records that were collected through AC CDC work. It is 1 only when the observer is current CDC staff or someone was hired by CDC for a field project. |
+| **Comments**   | |
+| **Examples**   |`1`,`0` |
+| **Data type**   | INTEGER|
+| **Length limit**   | 1|
+| **Data validation restrictions**   | |
+| **Internal or external use**   | Internal use only|
+| **Required field**   | |
 
 # Where
 ## `LATDEC`
