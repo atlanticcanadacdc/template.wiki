@@ -596,8 +596,8 @@ Ensure there is no redundancy across Observation fields.
 |           |    `HABITAT`     |
 | -------------  |-------------|
 | **Definition** | Habitat in which the taxon was found |
-| **Comments**   | Only needed for rare species & specimens. Microhabitat, including lichen substrate, can be entered here as: `Substrate: ...` |
-| **Examples**   |`gravel island in river` |
+| **Comments**   | Only needed for rare species & specimens. Microhabitat, including lichen substrate, can be entered here as: `Substrate: ...`. Please decode any habitat codes. |
+| **Examples**   |`gravel island in river`, `WD2: Red maple /  Cinnamon fern / Sphagnum` |
 | **Data type**   | TEXT |
 | **Length limit**   |255 |
 | **Data validation restrictions**   | |
