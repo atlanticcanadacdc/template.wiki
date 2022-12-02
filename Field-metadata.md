@@ -375,7 +375,7 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 | -------------  |-------------|
 | **Definition** | Further information on location uncertainty  |
 | **Comments**   |  Be as concise as possible.     |
-| **Examples**   |`estimated by AC CDC; phone GPS` |
+| **Examples**   |`LOCUNCM estimated by AC CDC; phone GPS` |
 | **Data type**   | TEXT |
 | **Length limit**   | 255|
 | **Data validation restrictions**   | |
