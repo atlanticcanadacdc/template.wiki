@@ -362,7 +362,7 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 |           |     `LOCUNCM`     |
 | -------------  |-------------|
 | **Definition** |Estimated horizontal uncertainty distance of location (metres)  |
-| **Comments**   |Use '10' for GPS locations. Use at least 100m if measurements are made using Google Maps/Google Earth.|
+| **Comments**   |Use '10' for GPS locations. Use at least 100 m if measurements are made using Google Maps/Google Earth, and the location has no recognizable landmarks nearby. If recognizable landmarks exist, it may be possible to assign a smaller `LOCUNCM` value (i.e., it is easier to derive accurate coordinates).|
 | **Examples**   | `10`, `50`, `500`, `1000` |
 | **Data type**   | POSITIVE INTEGER |
 | **Length limit**   | |
