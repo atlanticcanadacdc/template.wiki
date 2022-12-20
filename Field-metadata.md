@@ -535,7 +535,7 @@ Ensure there is no redundancy across Observation fields.
 | -------------  |-------------|
 | **Definition** | Description of state, condition or appearance of individual/group. |
 | **Comments**   |   E.g., patch dimensions, number of clumps, interesting markings or state of individual, e.g. 'pregnant'. Behavior and activity go in [`OBACTIV`](#obactiv)    |
-| **Examples**   | `corticolous`, `collected incidentally with CJC 4129`, `only 1 or 2 populations oberved`|
+| **Examples**   | `corticolous`, `collected incidentally with CJC 4129`, `only 1 or 2 populations observed`|
 | **Data type**   | TEXT |
 | **Length limit**   |255 |
 | **Data validation restrictions**   ||
@@ -596,7 +596,7 @@ Ensure there is no redundancy across Observation fields.
 |           |    `HABITAT`     |
 | -------------  |-------------|
 | **Definition** | Habitat in which the taxon was found |
-| **Comments**   | Microhabitat (e.g., lichen or bryophyte substrate) should also be added here`. Please decode any habitat codes. |
+| **Comments**   | Microhabitat (e.g., lichen or bryophyte substrate) should also be added here. Please decode any habitat codes. |
 | **Examples**   |`gravel island in river`, `WD2: Red maple /  Cinnamon fern / Sphagnum`, `on red maple in red maple/balsam fir swamp` |
 | **Data type**   | TEXT |
 | **Length limit**   |255 |
