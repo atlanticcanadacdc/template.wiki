@@ -535,7 +535,7 @@ Ensure there is no redundancy across Observation fields.
 | -------------  |-------------|
 | **Definition** | Description of state, condition or appearance of individual/group. |
 | **Comments**   |   E.g., patch dimensions, number of clumps, interesting markings or state of individual, e.g. 'pregnant'. Behavior and activity go in [`OBACTIV`](#obactiv)    |
-| **Examples**   | `corticolous`, `collected incidentally with CJC 4129`, `only 1 or 2 populations observed`|
+| **Examples**   | `corticolous`, `collected incidentally with CJC 4129`, `only 1 or 2 populations observed`, `1 thallus`, `2 thalli`|
 | **Data type**   | TEXT |
 | **Length limit**   |255 |
 | **Data validation restrictions**   ||
