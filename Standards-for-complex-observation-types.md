@@ -6,7 +6,7 @@
 ## Field standards
 | Field Name|AC CDC Standards and Notes|Examples|
 | -------------  |-------------|-------------|
-| `NAMEtemp`   |  `Genus species [ABSENT]`<br/>If the observation is tied to an existing record:`Genus species [ABSENT; old record IDNUM]`| <br/>`Platanthera hookeri [ABSENT; old record 625173]`   |
+| `NAMEtemp`   |  `Genus species [ABSENT]`<br/>If the observation is tied to an existing record:`Genus species [ABSENT; old record IDNUM]`| <br/>`Platanthera hookeri [ABSENT; old record is IDNUM 625173]`   |
 | `OBDESC`  | If the observation is tied to an existing record, enter this text in the existing record OBDESC field:<br/>`[site searched by observer on OBDATE but species not seen. DM_INITIALS DATE_OBDESC_NOTE_ADDED]`|`[site searched by Don McLelland on 2021 06 19 but species not seen. JEP 2021 09 20]`|
 
 
