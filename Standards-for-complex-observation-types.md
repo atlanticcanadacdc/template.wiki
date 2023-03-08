@@ -95,3 +95,9 @@ _E.g., iNaturalist, Facebook, Bug Guide, eBird, Moth Photographers Group_
 
 ## eBird - IN PROGRESS
 TBD.
+
+# Captive, cultivated or planted observations
+
+1. **Planted into wild habitat within the native range with the intention of population augmentation**: should be tracked as a regular occurrence, with a clear note in OBDESC (e.g., `OBDESC` = `planted for population augmentation`). 
+2. **Planted outside of the native range**: can be ignored entirely or (if the record is likely to come back at us again in future, especially SAR) added to the database with the `recEXCLUDE` = `1` i.e., the Exclude Record box turned on. Ensure there is a clear note in `recExcludeReason`
+3. **Planted ornamentally within native range**: should generally be excluded (either completely for most species or with database exclude box for SAR, i.e., `recEXCLUDE` = `1`).
