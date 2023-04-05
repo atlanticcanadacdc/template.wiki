@@ -559,7 +559,7 @@ Ensure there is no redundancy across Observation fields.
 | -------------  |-------------|
 | **Definition** | Phenology (bud, flower, seed; age or life stage) |
 | **Comments**   |  Full names: adult, juvenile, immature     |
-| **Examples**   | `adult`, `mature`, `flowering`, `fruiting`, `senescent` |
+| **Examples**   | `adult`, `mature`, `flowering`, `fruiting`, `senescent`, `eggs` |
 | **Data type**   | LOWERCASE TEXT |
 | **Length limit**   | 255|
 | **Data validation restrictions**   | Lowercase text only |
