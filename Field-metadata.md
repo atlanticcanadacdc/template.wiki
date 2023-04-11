@@ -351,7 +351,7 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 | -------------  |-------------|
 | **Definition** | Basis of coordinates and/or remark upon extent |
 | **Comments**   |  Be as concise as possible. Waypoint numbers are permissible in this field, if relevant.    |
-| **Examples**   | `phone GPS`, `Google Maps`, See [the _NOTELOCcoordinates controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#_noteloccoordinates-controlled-vocabulary) for permissible values, `wpt 345`, `wpt 345-356`|
+| **Examples**   | `phone GPS`, `Google Maps`, `True coordinates obtained from iNaturalist`, See [the _NOTELOCcoordinates controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#_noteloccoordinates-controlled-vocabulary) for permissible values, `wpt 345`, `wpt 345-356`|
 | **Data type**   | TEXT |
 | **Length limit**   |255 |
 | **Data validation restrictions**   | |
@@ -362,7 +362,7 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 |           |     `LOCUNCM`     |
 | -------------  |-------------|
 | **Definition** |Estimated horizontal uncertainty distance of location (metres)  |
-| **Comments**   |Use '10' for GPS locations. Use at least 100 m if measurements are made using Google Maps/Google Earth, and the location has no recognizable landmarks nearby. If recognizable landmarks exist, it may be possible to assign a smaller `LOCUNCM` value (i.e., it is easier to derive accurate coordinates).|
+| **Comments**   |Use '10' for GPS locations. Use at least 100 m if measurements are made using Google Maps/Google Earth, and the location has no recognizable landmarks nearby. If recognizable landmarks exist, it may be possible to assign a smaller `LOCUNCM` value (i.e., it is easier to derive accurate coordinates). Use `200` if coordinates are from iNaturalist and no `LOCUNCM` is provided by the iNat record.|
 | **Examples**   | `10`, `50`, `500`, `1000` |
 | **Data type**   | POSITIVE INTEGER |
 | **Length limit**   | |
@@ -375,7 +375,7 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 | -------------  |-------------|
 | **Definition** | Further information on location uncertainty  |
 | **Comments**   |  Be as concise as possible.     |
-| **Examples**   |`LOCUNCM estimated by AC CDC; phone GPS` |
+| **Examples**   |`LOCUNCM estimated by AC CDC; phone GPS`; `LOCUNCM set at 200m minimum` |
 | **Data type**   | TEXT |
 | **Length limit**   | 255|
 | **Data validation restrictions**   | |
