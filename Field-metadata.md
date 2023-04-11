@@ -266,7 +266,7 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 | -------------  |-------------|
 | **Definition** | Person who collected datum in field |
 | **Comments**   | Use this format: `lastname1, firstname1; lastname2, firstname2`. Use `unknown` only if the observer is confidently known to be unknown. Otherwise, use `blank`. If the first name or last name is missing, use a `?` to indicate a missing name. See [our people names standard](https://github.com/atlanticcanadacdc/template/wiki/General-data-standards#people-names) for more information. |
-| **Examples**   | `Blaney, Sean; Robinson, Sarah; Mazerolle, David`, `Blaney, Sean; et al.`, `unknown`, `<blank>`, `Cochran, ?` `Atlasser ID: <number>`, `Blaney, Sean; Robinson, Sarah; Mazerolle, David, plus 8 observers`|
+| **Examples**   | `Blaney, Sean; Robinson, Sarah; Mazerolle, David`, `Blaney, Sean; et al.`, `unknown`, `<blank>`, `Cochran, ?` `Atlasser ID: <number>`, `Blaney, Sean; Robinson, Sarah; Mazerolle, David, plus 8 observers`, `iNaturalist user: dominique150`|
 | **Data type**   | TEXT |
 | **Length limit**   | 255|
 | **Data validation restrictions**   | |
