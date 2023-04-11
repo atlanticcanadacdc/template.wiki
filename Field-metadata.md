@@ -375,7 +375,7 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 | -------------  |-------------|
 | **Definition** | Further information on location uncertainty  |
 | **Comments**   |  Be as concise as possible.     |
-| **Examples**   |`LOCUNCM estimated by AC CDC; phone GPS`; `LOCUNCM set at 200m minimum` |
+| **Examples**   |`LOCUNCM estimated by AC CDC; phone GPS`; `LOCUNCM set at 200m minimum` (for iNaturalist records)|
 | **Data type**   | TEXT |
 | **Length limit**   | 255|
 | **Data validation restrictions**   | |
