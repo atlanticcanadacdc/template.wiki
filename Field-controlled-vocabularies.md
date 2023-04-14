@@ -24,7 +24,7 @@
 
 # `PROTOCOL` controlled vocabulary
 ### List of acceptable terms
-`incidental`, `point count`, `area search`, `trapping`, `songmeter`, `eBird – Incidental`, `eBird - Travelling`
+`incidental`, `point count`, `area search`, `trapping`, `songmeter`, `eBird – Incidental`, `eBird - Casual Observation`, `eBird - Stationary Count`, `eBird - Traveling Count`
 
 **Note: Any combination of the above terms are acceptable if placed in alphabetical order and separated by a semi-colon `;`**
 `point count; songmeter`
