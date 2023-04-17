@@ -72,6 +72,12 @@ Example 2
 * `coordinates derived from phone`
 
 # Internal data standards
+When adding additional information to an existing record, in any field, denote the added information with a string encased in square brackets and include your initials & date of the change. 
+
+Examples:
+`[site visited by Pamela Mills and Claire Wilson O'Driscoll in 2020: tree was vegetative; JEP 2023 04 17]`
+
+
 ## Standard texts
 
 1.  When AC CDC directions script is used for directions append:
