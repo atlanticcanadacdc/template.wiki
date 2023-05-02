@@ -891,3 +891,88 @@ where AJ is EDITION|
 | **Data validation restrictions**   | |
 | **Internal or external use**   | Internal use|
 | **Required field**   | No |
+
+## `_NOTELOCcoordinates`
+See [`NOTELOCcoordinates`](#NOTELOCcoordinates)
+
+## `_NOTELOClocuncm`
+See [`NOTELOClocuncm`](#NOTELOClocuncm)
+
+## `_NOTELOCsurveysite`
+See [`NOTELOCsurveysite`](#NOTELOCsurveysite)
+
+## `_NOTELOCdirections`
+See [`NOTELOCdirections`](#NOTELOCdirections)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
