@@ -1,7 +1,7 @@
 Jump to sections:
 [Identifier](#identifier), [When](#when), [What](#what), [Who](#who), [Where](#where), [Observation details](#observation-details), [Collection data](#collection-data), [Notes](#notes), [Reference attributes](#reference-attributes)
 
-Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](#MM), [`DD`](#DD), [`yyyy2`](#yyyy2), [`mm2`](#mm2), [`dd2`](#dd2), [`OBDATE`](#OBDATE), [`obDATEverbatim`](#obDATEverbatim), [`OBTIME`](#OBTIME), [`OBTIMEend`](#OBTIMEend), [`SCNAME`](#SCNAME), [`COMMON NAME`](#common-name), [`ELCODE`](#ELCODE), [`NAMETEMP`](#NAMETEMP), [`NOTETAX`](#NOTETAX), [`MCODE`](#MCODE), [`GNAME`](#GNAME), [`NNAME {SCINAME}`](#nname-sciname), [`COMNAME`](#COMNAME), [`NOMCOMMUN`](#NOMCOMMUN), [`OBSERVER`](#OBSERVER), [`IDENTBY`](#IDENTBY), [`CDCOBSERVER`](#CDCOBSERVER), [`LATDEC`](#LATDEC), [`LONDEC`](#LONDEC), [`LATDEC2`](#LATDEC2), [`LONDEC2`](#LONDEC2), [`_NOTELOCcoordinates`](#_NOTELOCcoordinates), [`LOCUNCM`](#LOCUNCM), [`_NOTELOClocuncm`](#_NOTELOClocuncm), [`SURVEYSITE`](#SURVEYSITE), [`_NOTELOCsurveysite`](#_NOTELOCsurveysite), [`DIRECTIONS`](#DIRECTIONS), [`_NOTELOCdirections`](#_NOTELOCdirections), [`SITECODE`](#SITECODE), [`ELEVmin`](#ELEVmin), [`SUBNAT`](#SUBNAT), [`OBEVID`](#OBEVID), [`OBABUN`](#OBABUN), [`OBABUNSITE`](#OBABUNSITE), [`OBCOUNT`](#OBCOUNT), [`OBASSP`](#OBASSP), [`OBDESC`](#OBDESC), [`OBACTIV`](#OBACTIV), [`OBPHEN`](#OBPHEN), [`OBSEX`](#OBSEX), [`OBDATA`](#OBDATA), [`HABITAT`](#HABITAT), [`OBTHREAT`](#OBTHREAT), [`GENDESC`](#GENDESC), [`ENVIRONMENTAL`](#ENVIRONMENTAL), [`URL`](#URL), [`PROJECT`](#PROJECT), [`PROTOCOL`](#PROTOCOL), [`CONFEATYPE`](#CONFEATYPE), [`LOCUNCTYPE`](#LOCUNCTYPE), [`REPRACCU`](#REPRACCU), [`CONFCOMP`](#CONFCOMP), [`COLLECTION`](#COLLECTION), [`COLLNUM`](#COLLNUM), [`COLLDUP`](#COLLDUP), [`ACCNUM`](#ACCNUM), [`NOTE1`](#NOTE1), [`NOTE2`](#NOTE2), [`NOTE3`](#NOTE3), [`GENCOM`](#GENCOM), [`RUID`](#RUID), [`BESTSOURCE`](#BESTSOURCE), [`importFile`](#importFile), [`EDITION`](#EDITION), [`MAINHIST`](#MAINHIST)
+Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](#MM), [`DD`](#DD), [`yyyy2`](#yyyy2), [`mm2`](#mm2), [`dd2`](#dd2), [`OBDATE`](#OBDATE), [`obDATEverbatim`](#obDATEverbatim), [`OBTIME`](#OBTIME), [`OBTIMEend`](#OBTIMEend), [`SCNAME`](#SCNAME), [`COMMON NAME`](#common-name), [`ELCODE`](#ELCODE), [`NAMETEMP`](#NAMETEMP), [`NOTETAX`](#NOTETAX), [`MCODE`](#MCODE), [`GNAME`](#GNAME), [`NNAME {SCINAME}`](#nname-sciname), [`COMNAME`](#COMNAME), [`NOMCOMMUN`](#NOMCOMMUN), [`OBSERVER`](#OBSERVER), [`IDENTBY`](#IDENTBY), [`CDCOBSERVER`](#CDCOBSERVER), [`LATDEC`](#LATDEC), [`LONDEC`](#LONDEC), [`LATDEC2`](#LATDEC2), [`LONDEC2`](#LONDEC2), [`NOTELOCcoordinates`](#NOTELOCcoordinates), [`LOCUNCM`](#LOCUNCM), [`NOTELOClocuncm`](#NOTELOClocuncm), [`SURVEYSITE`](#SURVEYSITE), [`NOTELOCsurveysite`](#NOTELOCsurveysite), [`DIRECTIONS`](#DIRECTIONS), [`NOTELOCdirections`](#NOTELOCdirections), [`SITECODE`](#SITECODE), [`ELEVmin`](#ELEVmin), [`SUBNAT`](#SUBNAT), [`OBEVID`](#OBEVID), [`OBABUN`](#OBABUN), [`OBABUNSITE`](#OBABUNSITE), [`OBCOUNT`](#OBCOUNT), [`OBASSP`](#OBASSP), [`OBDESC`](#OBDESC), [`OBACTIV`](#OBACTIV), [`OBPHEN`](#OBPHEN), [`OBSEX`](#OBSEX), [`OBDATA`](#OBDATA), [`HABITAT`](#HABITAT), [`OBTHREAT`](#OBTHREAT), [`GENDESC`](#GENDESC), [`ENVIRONMENTAL`](#ENVIRONMENTAL), [`URL`](#URL), [`PROJECT`](#PROJECT), [`PROTOCOL`](#PROTOCOL), [`CONFEATYPE`](#CONFEATYPE), [`LOCUNCTYPE`](#LOCUNCTYPE), [`REPRACCU`](#REPRACCU), [`CONFCOMP`](#CONFCOMP), [`COLLECTION`](#COLLECTION), [`COLLNUM`](#COLLNUM), [`COLLDUP`](#COLLDUP), [`ACCNUM`](#ACCNUM), [`NOTE1`](#NOTE1), [`NOTE2`](#NOTE2), [`NOTE3`](#NOTE3), [`GENCOM`](#GENCOM), [`RUID`](#RUID), [`BESTSOURCE`](#BESTSOURCE), [`importFile`](#importFile), [`EDITION`](#EDITION), [`MAINHIST`](#MAINHIST)
 
 # Identifier
 ## `REFNUM`
@@ -346,12 +346,12 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No|
 
-## `_NOTELOCcoordinates`
-|           |   `_NOTELOCcoordinates`       |
+## `NOTELOCcoordinates`
+|           |   `NOTELOCcoordinates`       |
 | -------------  |-------------|
 | **Definition** | Basis of coordinates and/or remark upon extent |
 | **Comments**   |  Be as concise as possible. Waypoint numbers are permissible in this field, if relevant.    |
-| **Examples**   | `phone GPS`, `Google Maps`, `True coordinates obtained from iNaturalist`, See [the _NOTELOCcoordinates controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#_noteloccoordinates-controlled-vocabulary) for permissible values, `wpt 345`, `wpt 345-356`|
+| **Examples**   | `phone GPS`, `Google Maps`, `True coordinates obtained from iNaturalist`, See [the NOTELOCcoordinates controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#noteloccoordinates-controlled-vocabulary) for permissible values, `wpt 345`, `wpt 345-356`|
 | **Data type**   | TEXT |
 | **Length limit**   |255 |
 | **Data validation restrictions**   | |
@@ -370,8 +370,8 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | Yes. Data cannot be loaded without this field completed|
 
-## `_NOTELOClocuncm`
-|           |     `_NOTELOClocuncm`     |
+## `NOTELOClocuncm`
+|           |     `NOTELOClocuncm`     |
 | -------------  |-------------|
 | **Definition** | Further information on location uncertainty  |
 | **Comments**   |  Be as concise as possible.     |
@@ -394,8 +394,8 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 | **Internal or external use**   | Both internal and external use|
 | **Required field**   | No |
 
-## `_NOTELOCsurveysite`
-|           |    `_NOTELOCsurveysite`      |
+## `NOTELOCsurveysite`
+|           |    `NOTELOCsurveysite`      |
 | -------------  |-------------|
 | **Definition** | Further information about survey site.  |
 | **Comments**   |  Be as concise as possible.      |
@@ -410,7 +410,7 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 |           |     `DIRECTIONS`     |
 | -------------  |-------------|
 | **Definition** | Detailed instructions for re-finding observation. Distance and direction from a landmark |
-| **Comments**   |   If not provided, can be added by AC CDC script for observations with `LOCUNCM` <= `100`. If added by script add to `_NOTELOCdirections`: `Directions generated by AC CDC script`    |
+| **Comments**   |   If not provided, can be added by AC CDC script for observations with `LOCUNCM` <= `100`. If added by script add to `NOTELOCdirections`: `Directions generated by AC CDC script`    |
 | **Examples**   | `S of Gagetown, 100m upstream from mouth of Mud Creek` |
 | **Data type**   | TEXT |
 | **Length limit**   | 255|
@@ -419,11 +419,11 @@ Jump to fields: [`REFNUM`](#REFNUM), [`IDNUM`](#IDNUM), [`YYYY`](#YYYY), [`MM`](
 | **Required field**   | No |
 
 
-## `_NOTELOCdirections`
-|           |   `_NOTELOCdirections`       |
+## `NOTELOCdirections`
+|           |   `NOTELOCdirections`       |
 | -------------  |-------------|
 | **Definition** | Further information about directions  |
-| **Comments**   |   Be as concise as possible. If `DIRECTIONS` added by script add to `_NOTELOCdirections`: `Directions generated by AC CDC script`    |
+| **Comments**   |   Be as concise as possible. If `DIRECTIONS` added by script add to `NOTELOCdirections`: `Directions generated by AC CDC script`    |
 | **Examples**   | |
 | **Data type**   | TEXT |
 | **Length limit**   | 255|
