@@ -670,7 +670,7 @@ Ensure there is no redundancy across Observation fields.
 | -------------  |-------------|
 | **Definition** | Type of survey used for data collection |
 | **Comments**   |   This provides an indication of biases and level of search effort    |
-| **Examples**   | See [the PROTOCOL controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#protocol-controlled-vocabulary) for allowable values.
+| **Examples**   | See [the PROTOCOL controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#protocol-controlled-vocabulary) for suggested values.
 | **Data type**   | LOWERCASE TEXT |
 | **Length limit**   | |
 | **Data validation restrictions**   | Lowercase text only.|
