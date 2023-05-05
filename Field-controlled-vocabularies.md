@@ -5,6 +5,7 @@
 `photo`
 `aural detection`
 `sound recording`
+`ARU recording`
 `video recording`
 `indirect (e.g., scat, pellets, tracks, browse)`
 `perennial nest site`
