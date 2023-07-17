@@ -893,16 +893,16 @@ where AJ is EDITION|
 | **Required field**   | No |
 
 ## `_NOTELOCcoordinates`
-See [`NOTELOCcoordinates`](#NOTELOCcoordinates)
+See [`NOTELOCcoordinates`](#noteloccoordinates)
 
 ## `_NOTELOClocuncm`
-See [`NOTELOClocuncm`](#NOTELOClocuncm)
+See [`NOTELOClocuncm`](#noteloclocuncm)
 
 ## `_NOTELOCsurveysite`
-See [`NOTELOCsurveysite`](#NOTELOCsurveysite)
+See [`NOTELOCsurveysite`](#notelocsurveysite)
 
 ## `_NOTELOCdirections`
-See [`NOTELOCdirections`](#NOTELOCdirections)
+See [`NOTELOCdirections`](#notelocdirections)
 
 
 
