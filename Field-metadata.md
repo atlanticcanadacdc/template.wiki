@@ -351,7 +351,7 @@ Jump to fields: [`REFNUM`](#refnum), [`IDNUM`](#idnum), [`YYYY`](#yyyy), [`MM`](
 | -------------  |-------------|
 | **Definition** | Basis of coordinates and/or remark upon extent |
 | **Comments**   |  Be as concise as possible. Waypoint numbers are permissible in this field, if relevant.    |
-| **Examples**   | `phone GPS`, `Google Maps`, `True coordinates obtained from iNaturalist`, See [the NOTELOCcoordinates controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#noteloccoordinates-controlled-vocabulary) for permissible values, `wpt 345`, `wpt 345-356`|
+| **Examples**   | `phone GPS`, `Google Maps`, `iNaturalist`, See [the NOTELOCcoordinates controlled vocabulary](https://github.com/atlanticcanadacdc/template/wiki/Field-controlled-vocabularies#noteloccoordinates-controlled-vocabulary) for permissible values, `wpt 345`, `wpt 345-356`|
 | **Data type**   | TEXT |
 | **Length limit**   |255 |
 | **Data validation restrictions**   | |
