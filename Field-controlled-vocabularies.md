@@ -33,6 +33,6 @@
 
 # `_NOTELOCcoordinates` controlled vocabulary
 ### List of acceptable terms
-`GPS`, `digital basemap`, `Google Maps`, `Google Earth`, `GPS track`, `smartphone map pin`, `phone GPS`, `phone app`, 'iNaturalist'
+`GPS`, `digital basemap`, `Google Maps`, `Google Earth`, `GPS track`, `smartphone map pin`, `phone GPS`, `phone app`, `iNaturalist`
 
 **Note: Any combination of the above terms are acceptable if placed in alphabetical order and separated by a semi-colon `;`**
