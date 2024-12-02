@@ -22,7 +22,7 @@
 
 # `OBABUNSITE` controlled vocabulary
 ### List of acceptable terms
-`common`, `rare`, `uncommon within survey site`
+`common`, `rare`, `uncommon`
 
 # `PROTOCOL` controlled vocabulary
 ### List of acceptable terms
