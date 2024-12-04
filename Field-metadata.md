@@ -150,8 +150,8 @@ Jump to fields: [`REFNUM`](#refnum), [`IDNUM`](#idnum), [`YYYY`](#yyyy), [`MM`](
 | **Required field**   | No |
 
 # What
-## `SCNAME`
-|           |    `SCNAME`      |
+## `SCINAME`
+|           |    `SCINAME`      |
 | -------------  |-------------|
 | **Definition** | Scientific name as given by reference |
 | **Comments**   |       |
