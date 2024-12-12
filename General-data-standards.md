@@ -46,7 +46,7 @@ Exceptions:
 - since we very seldom have date range data, it might not be worth exporting `obDATE2` with all exports since it will almost always be empty (see `obDATE` below)
 - user can provide data in `OBDATE` format or in separate `YYYY2`, `MM2`, `DD2` fields
 
-`obDATEverbatim` [currently internal only]
+`obDATEverbatim`
 - this can hold any text description of the date or details about uncertainty
 - e.g., `spring 2010`, `collected sometime between 4 June and 23 July`
 - we can decide as a team whether this needs to be exported with data (it may be used more commonly than `obDATE2`, but likely still not very often)
