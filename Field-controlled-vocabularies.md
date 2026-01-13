@@ -27,7 +27,7 @@
 
 # `PROTOCOL` controlled vocabulary
 ### List of acceptable terms
-`incidental`, `point count`, `area search`, `trapping`, `songmeter`, `utonomous recording units (ARUs)`,`eBird(incidental)`, `eBird(travelling), `eBird(stationary)`, `eBird(banding)`, `Special Management Practices (SMP)`
+`incidental`, `point count`, `area search`, `trapping`, `songmeter`, `utonomous recording units (ARUs)`,`eBird(incidental)`, `eBird(travelling)`, `eBird(stationary)`, `eBird(banding)`, `Special Management Practices (SMP)`
 
 **Note: eBird protocol types (incidental/casual, stationary, travelling, area, banding, pelagic) are important to record. Any combination of the above terms are acceptable if placed in alphabetical order and separated by a semi-colon `;`**
 `point count; songmeter`
